@@ -6,11 +6,11 @@ Bahan untuk meninjau add-on CPU, pengujian visual dan hasil benchmark. Mulai den
 
 | Berkas | Isi |
 |---|---|
-| [ZIP add-on dan semua laporan publik](https://github.com/winsencrypto06-jpg/Pro/releases/download/v1.3.0/ProStickman-CPU-Turbo-V1.3-Publik.zip) | Kode, SKILL.md, alat uji, driver Linux opsional, video uji, laporan dan riwayat versi |
-| [ZIP khusus laporan](https://github.com/winsencrypto06-jpg/Pro/releases/download/v1.3.0/ProStickman-Laporan-V1.3.zip) | Laporan, histori, pengukuran dan bukti QC tanpa program atau video |
+| [ZIP add-on dan semua laporan publik](https://raw.githubusercontent.com/winsencrypto06-jpg/Pro/main/unduhan/ProStickman-CPU-Turbo-V1.3-Publik.zip) | Kode, SKILL.md, alat uji, driver Linux opsional, video uji, laporan dan riwayat versi |
+| [ZIP khusus laporan](https://raw.githubusercontent.com/winsencrypto06-jpg/Pro/main/unduhan/ProStickman-Laporan-V1.3.zip) | Laporan, histori, pengukuran dan bukti QC tanpa program atau video |
 | [Benchmark CSV](Benchmark-V13.csv) · [QC 8 detik](QC-8-detik.json) · [Validasi](VALIDASI-PUBLIK.json) · [SHA-256](SHA256SUMS) | Bukti ringkas dan checksum unduhan |
 
-**Untuk analisis di ChatGPT**, berikan tautan teks mentah atau lampirkan ZIP laporan. Untuk audit implementasi, gunakan ZIP add-on. File ZIP otomatis dari menu Code hanya memuat isi repositori.
+**Untuk analisis di ChatGPT**, berikan tautan teks mentah atau lampirkan ZIP laporan. Untuk audit implementasi, gunakan ZIP add-on. Kedua file ZIP tersedia langsung di direktori unduhan. Untuk mengecek SHA-256, letakkan file unduhan dan SHA256SUMS dalam satu direktori.
 
 ## Hasil utama
 
