@@ -1,0 +1,85 @@
+{
+  "scope": "Validation of the publication copy, no new render",
+  "source_addon_sha256": "cf6715aea946a58a42f6adbd183b36894fd82a20a6e329e7f45c427b9bfc8607",
+  "source_addon_files": 847,
+  "private_kit_files_present": 0,
+  "unchanged_code_and_driver": true,
+  "unchanged_previews": true,
+  "tests_passed": 61,
+  "deleted_reference_worksheets": [
+    "reports/qa/rick/to_judge.md",
+    "reports/v11/cold1080/qa/rick/to_judge.md",
+    "reports/v11/cold540/qa/rick/to_judge.md"
+  ],
+  "measurements": {
+    "samples": {
+      "sixty": {
+        "frames": 60,
+        "width": 540,
+        "native_fps": 60,
+        "comparison": "paired",
+        "seconds": [
+          237.53791337599978,
+          137.57173900099997
+        ],
+        "ratio": 1.7266476029228153,
+        "sha256": "7a00b46ab5cba5d8e02b23d368d31f8509e6a1b40b6dc99b6e622150c4a3170e",
+        "cache_hits": 0
+      },
+      "hd": {
+        "frames": 12,
+        "width": 1080,
+        "native_fps": 60,
+        "comparison": "paired",
+        "seconds": [
+          180.64950001399984,
+          100.6653436849997
+        ],
+        "ratio": 1.7945550414975509,
+        "sha256": "fe51e08b79a95159055e3f726a1bce2d921445990eac53c9b366e0940a4ef093",
+        "cache_hits": 0
+      },
+      "hd60": {
+        "frames": 60,
+        "width": 1080,
+        "native_fps": 60,
+        "comparison": "paired",
+        "seconds": [
+          858.3665084849999,
+          416.2404834699996
+        ],
+        "ratio": 2.0621889089912764,
+        "sha256": "be41ce4f63db020551f7978150d73e7c20333c32e47188d0679f72a21123e947",
+        "cache_hits": 0
+      },
+      "repeat": {
+        "frames": 60,
+        "width": 1080,
+        "native_fps": 60,
+        "comparison": "paired",
+        "seconds": [
+          872.3885492279987,
+          435.5665707040025
+        ],
+        "ratio": 2.002882240980901,
+        "sha256": "be41ce4f63db020551f7978150d73e7c20333c32e47188d0679f72a21123e947",
+        "cache_hits": 0
+      },
+      "eight": {
+        "frames": 480,
+        "width": 540,
+        "native_fps": 60,
+        "comparison": "archive",
+        "seconds": [
+          1305.08284487,
+          978.7732492720002
+        ],
+        "ratio": 1.3333863035597928,
+        "sha256": "06e47d2084b16d202c987913cba11dc94e1bbd4f637ae588ea08bc506166404f",
+        "cache_hits": 0
+      }
+    },
+    "production_eligible": false
+  },
+  "production_rendered": false
+}
