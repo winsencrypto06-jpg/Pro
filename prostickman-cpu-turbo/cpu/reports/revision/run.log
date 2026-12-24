@@ -1,0 +1,3 @@
+Run: /workspace/Lab/integration/runs/6179c72b117ed9e2699325b24c471a03fb583e3d9dda4c614f8b190d71af6b06
+Reused 6 verified frames preceding face revision
+{"total": 5.8484145560005345, "setup_and_render": 5.013329374000023, "encode_verify": 0.8350851820005118, "workers": 1, "cache_hits": 6, "frames": 6, "sha256": "732c0b4d474cf2a1db36f923ebe9978bfd3157f95dda2ebc1e1f6b0ed46d3535"}

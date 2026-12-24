@@ -1,0 +1,62 @@
+############################################################
+# BAGIAN A: ISI SETIAP VIDEO BARU (hanya bagian ini yang diubah)
+############################################################
+
+JUDUL: [judul utama, WAJIB pakai hook: Kenapa / Bagaimana / Apa Jadinya Jika / Ini Alasan / Rahasia / Ternyata]
+JUDUL CADANGAN: [2 judul lain, masing-masing hook yang berbeda]
+DURASI: [contoh: 100 detik]
+HOOK 4 DETIK (baris 01 naskah, 8-10 kata, aksi aneh, tanpa tanggal/tempat dulu): "[kalimat hook]"
+KALIMAT LOOP (baris terakhir, menggantung dan disambung oleh baris 01): "[kalimat loop]"
+FILE SUARA: [path file VO, contoh <DOWNLOADS>\vo_judul.wav, atau lampirkan]
+NAMA FOLDER FILM: [contoh: tiger-tank]  -> <WORKSPACE>\shorts\<nama>\
+NASKAH: [path file naskah, atau tempel di bawah]
+
+BEAT (satu baris per beat: kata persis = apa yang terlihat, SATU aksi pada SATU kata yang disebut):
+01 "[kata persis]" = [apa yang terlihat], aksi pada kata "[kata]"
+02 ...
+
+CAST (setiap karakter; SATU warna khas hanya pada tokoh utama):
+- [nama]: [peran, umur, kostum, sifat]. Warna khas: [warna] (tokoh utama saja)
+- [nama]: ...
+
+SETS (setiap tempat, era, prop bernama dengan bekas pakai):
+- [tempat], [tahun]: [prop 1 dengan bekas/kerusakan], [prop 2], ...
+
+LIGHT (sumber cahaya + suasana per beat, dan bagaimana berubah):
+- beat [x-y]: [sumber], [suasana]
+- perubahan: [kapan dan kenapa cahaya berubah]
+
+STILLNESS (satu momen diam yang direncanakan):
+- beat [x], kata "[kata]": [apa yang diam dan berapa lama]
+
+SIGNATURE SHOT (satu shot yang Rick tidak akan pernah buat):
+- beat [x]: [deskripsi shot]
+
+CATATAN KHUSUS (boleh kosong):
+- [contoh: tanpa simbol tertentu, nada lucu, dsb.]
+
+
+############################################################
+# BAGIAN B: TETAP (JANGAN DIUBAH)
+############################################################
+
+Pakai skill dibikingerak-pro. Buat film "[JUDUL di bagian A]" dari isian bagian A.
+
+STEP 0: baca DIBIKINGERAK_RULES.md, SKILL.md, HANDOFF.md, jalankan `python tools/refresh_installed_skill.py`, lalu tulis "Skill checked, up to date".
+
+TARGET: kualitas Rick. Token hanya panduan, tidak pernah alasan untuk melewatkan pengecekan.
+
+BAHASA DAN TEKS: semua dalam Bahasa Indonesia. TANPA caption atau subtitle di frame mana pun (DIBIKINGERAK_RULES 11f).
+
+HOOK DAN LOOP (DIBIKINGERAK_RULES 11g): setiap judul pakai hook; hook selesai dalam 4 detik pertama (cek di words.json); video LOOP mulus untuk TikTok/Reels/Shorts: kalimat terakhir disambung kalimat pertama, frame terakhir kembali persis ke frame 0, musik tanpa fade-out, tanpa end card. `python tools/check_loop.py` harus LOOP PASS sebelum saya lihat versi apa pun.
+
+SUARA: pakai file suara saya persis apa adanya, tanpa dipotong. Transkripsi (Whisper, bahasa Indonesia) jadi words.json, lalu tulis detik mulai dan selesai setiap beat di PICTURE_PLAN.md.
+
+PIPELINE: mode A+ (DIBIKINGERAK_RULES 11h): dibangun di three.js, material dibuat dan di-bake di Blender ke model (bake_materials.py + bake_hero.py, satu atlas per objek utama; bagian yang bergerak di-bake terpisah), film final dirender three.js. Mode B (render penuh Blender) hanya kalau saya minta. Cek fakta naskah sebelum membangun; kalau ada fakta yang meragukan, tanya saya dulu.
+
+URUTAN YANG SAYA LIHAT (jangan tunjukkan apa pun sebelum lulus pengecekan: check.mjs 0 FAIL dan dibandingkan berdampingan dengan standar Rick; kalau klip referensi Rick tidak ada, bandingkan dengan angka di references/measure dan gambar di references/look_locked, dan bilang begitu):
+1. Daftar prop dan look card dulu.
+2. Lalu hook yang sudah bergerak (10-15 detik, dengan suara).
+3. Lalu seluruh film versi kasar (three.js) + PICTURE_PLAN.md. Ini satu-satunya gate: saya bilang ya atau apa yang diubah.
+4. Setelah saya setuju: bake Blender per tempat, lalu satu still per tempat A+ berdampingan dengan still Blender dari momen yang sama, plus perkiraan lama render final. Render final baru dimulai setelah saya bilang OK.
+5. Final: final.mp4 dari render three.js (lulus check_loop.py), cover 1080x1920 tanpa teks, YOUTUBE.md (3 judul ber-hook, deskripsi, hashtag) dalam Bahasa Indonesia.

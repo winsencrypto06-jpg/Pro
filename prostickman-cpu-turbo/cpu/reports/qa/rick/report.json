@@ -1,0 +1,578 @@
+{
+ "profile": "ink-blender",
+ "checks": [
+  {
+   "check": "Shot length (median)",
+   "unit": "s",
+   "yours": 2.625,
+   "ref_min": 1.8333,
+   "ref_median": 2.5833250000000003,
+   "ref_max": 5.5208,
+   "digits": 1,
+   "area": "editing",
+   "side": "",
+   "exempt": true,
+   "exempt_reason": "camera-cut exception (dibikingerak-pro uses 0–2 cuts / one-take)",
+   "verdict": "exempt (camera-cut exception (dibikingerak-pro uses 0–2 cuts / one-take))",
+   "severity": null
+  },
+  {
+   "check": "Shots per minute",
+   "unit": "/min",
+   "yours": 22.5,
+   "ref_min": 10.698371886105132,
+   "ref_median": 18.302226173522502,
+   "ref_max": 21.609834439200238,
+   "digits": 1,
+   "area": "editing",
+   "side": "",
+   "exempt": true,
+   "exempt_reason": "camera-cut exception (dibikingerak-pro uses 0–2 cuts / one-take)",
+   "verdict": "exempt (camera-cut exception (dibikingerak-pro uses 0–2 cuts / one-take))",
+   "severity": null
+  },
+  {
+   "check": "Dissolves among transitions",
+   "unit": "%",
+   "yours": 0.0,
+   "ref_min": 14.285714285714285,
+   "ref_median": 92.58241758241758,
+   "ref_max": 100.0,
+   "digits": 0,
+   "area": "editing",
+   "side": "",
+   "exempt": true,
+   "exempt_reason": "camera-cut exception (dibikingerak-pro uses 0–2 cuts / one-take)",
+   "verdict": "exempt (camera-cut exception (dibikingerak-pro uses 0–2 cuts / one-take))",
+   "severity": null
+  },
+  {
+   "check": "Dissolve length (median)",
+   "unit": "s",
+   "yours": null,
+   "ref_min": 0.2083,
+   "ref_median": 0.25,
+   "ref_max": 0.375,
+   "digits": 2,
+   "area": "editing",
+   "side": "",
+   "exempt": true,
+   "exempt_reason": "camera-cut exception (dibikingerak-pro uses 0–2 cuts / one-take)",
+   "verdict": "exempt (camera-cut exception (dibikingerak-pro uses 0–2 cuts / one-take))",
+   "severity": null
+  },
+  {
+   "check": "Camera moving (share of time)",
+   "unit": "%",
+   "yours": 97.70135632183909,
+   "ref_min": 92.24553715670436,
+   "ref_median": 97.98892309285256,
+   "ref_max": 99.8871546275395,
+   "digits": 0,
+   "area": "camera",
+   "side": "",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "like theirs",
+   "severity": 0.0
+  },
+  {
+   "check": "Camera speed (median per shot)",
+   "unit": "% width/s",
+   "yours": 55.984,
+   "ref_min": 12.02426,
+   "ref_median": 27.302395,
+   "ref_max": 41.39406,
+   "digits": 1,
+   "area": "camera",
+   "side": "high",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "the camera moves faster",
+   "severity": 0.49676674679432603
+  },
+  {
+   "check": "Zoom / push-in rate (median per shot)",
+   "unit": "%/s",
+   "yours": 11.977,
+   "ref_min": 5.14555,
+   "ref_median": 9.663499999999999,
+   "ref_max": 15.934,
+   "digits": 2,
+   "area": "camera",
+   "side": "",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "like theirs",
+   "severity": 0.0
+  },
+  {
+   "check": "Brightness (mean luma)",
+   "unit": "Y' 0-255",
+   "yours": 124.02,
+   "ref_min": 60.121,
+   "ref_median": 106.5025,
+   "ref_max": 129.32,
+   "digits": 0,
+   "area": "light",
+   "side": "",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "like theirs",
+   "severity": 0.0
+  },
+  {
+   "check": "Shadows (5th percentile luma)",
+   "unit": "Y'",
+   "yours": 30.189,
+   "ref_min": 1.7328,
+   "ref_median": 29.761,
+   "ref_max": 38.7615,
+   "digits": 0,
+   "area": "light",
+   "side": "",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "like theirs",
+   "severity": 0.0
+  },
+  {
+   "check": "Highlights (95th percentile luma)",
+   "unit": "Y'",
+   "yours": 186.48,
+   "ref_min": 177.88,
+   "ref_median": 205.91250000000002,
+   "ref_max": 231.59,
+   "digits": 0,
+   "area": "light",
+   "side": "",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "like theirs",
+   "severity": 0.0
+  },
+  {
+   "check": "Contrast (p95 - p05)",
+   "unit": "Y'",
+   "yours": 174.67,
+   "ref_min": 164.97,
+   "ref_median": 171.465,
+   "ref_max": 201.41,
+   "digits": 0,
+   "area": "light",
+   "side": "",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "like theirs",
+   "severity": 0.0
+  },
+  {
+   "check": "Saturation",
+   "unit": "HSV S",
+   "yours": 0.49434,
+   "ref_min": 0.30658,
+   "ref_median": 0.47341500000000003,
+   "ref_max": 0.56984,
+   "digits": 2,
+   "area": "colour",
+   "side": "",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "like theirs",
+   "severity": 0.0
+  },
+  {
+   "check": "Colourfulness",
+   "unit": "M",
+   "yours": 92.97,
+   "ref_min": 39.7485,
+   "ref_median": 62.1005,
+   "ref_max": 80.67,
+   "digits": 0,
+   "area": "colour",
+   "side": "high",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "the picture is more colourful",
+   "severity": 0.30057549210072937
+  },
+  {
+   "check": "Green / magenta tint (G - (R+B)/2)",
+   "unit": "R'G'B'",
+   "yours": -6.349999999999994,
+   "ref_min": -18.86200000000001,
+   "ref_median": -3.9158749999999927,
+   "ref_max": 11.167000000000002,
+   "digits": 1,
+   "area": "colour",
+   "side": "",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "like theirs",
+   "severity": 0.0
+  },
+  {
+   "check": "Warm / cool balance (R - B)",
+   "unit": "R'G'B'",
+   "yours": -17.379999999999995,
+   "ref_min": -42.45099999999999,
+   "ref_median": 14.775000000000006,
+   "ref_max": 66.74549999999999,
+   "digits": 1,
+   "area": "colour",
+   "side": "",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "like theirs",
+   "severity": 0.0
+  },
+  {
+   "check": "Reds, oranges and yellows (hue 330-60 deg)",
+   "unit": "%",
+   "yours": 44.868195312500006,
+   "ref_min": 12.238127061199217,
+   "ref_median": 51.06208744873692,
+   "ref_max": 95.19932659826827,
+   "digits": 0,
+   "area": "colour",
+   "side": "",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "like theirs",
+   "severity": 0.0
+  },
+  {
+   "check": "Yellow-greens and greens (hue 60-180 deg)",
+   "unit": "%",
+   "yours": 2.5607773328125,
+   "ref_min": 0.4779304228815405,
+   "ref_median": 1.7071241280148093,
+   "ref_max": 23.277008857833273,
+   "digits": 0,
+   "area": "colour",
+   "side": "",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "like theirs",
+   "severity": 0.0
+  },
+  {
+   "check": "Cyans and blues (hue 180-270 deg)",
+   "unit": "%",
+   "yours": 48.99066187500001,
+   "ref_min": 2.7673792558686254,
+   "ref_median": 32.84014905371565,
+   "ref_max": 82.14842013092995,
+   "digits": 0,
+   "area": "colour",
+   "side": "",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "like theirs",
+   "severity": 0.0
+  },
+  {
+   "check": "Fine detail (edge density)",
+   "unit": "%",
+   "yours": 5.5494,
+   "ref_min": 5.8500000000000005,
+   "ref_median": 12.027000000000001,
+   "ref_max": 19.56,
+   "digits": 1,
+   "area": "detail",
+   "side": "low",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "less fine detail: surfaces look emptier",
+   "severity": 0.021925601750547065
+  },
+  {
+   "check": "Sharpness (Laplacian variance)",
+   "unit": "",
+   "yours": 179.59,
+   "ref_min": 526.86,
+   "ref_median": 1423.075,
+   "ref_max": 2499.35,
+   "digits": 0,
+   "area": "detail",
+   "side": "low",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "the picture is softer",
+   "severity": 0.17605665934935033
+  },
+  {
+   "check": "Light change inside a shot (luma IQR)",
+   "unit": "Y'",
+   "yours": 5.9495,
+   "ref_min": 6.08075,
+   "ref_median": 9.30475,
+   "ref_max": 13.4875,
+   "digits": 1,
+   "area": "light",
+   "side": "low",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "the brightness inside a shot is steadier",
+   "severity": 0.0177203226786378
+  },
+  {
+   "check": "New pictures per second",
+   "unit": "/s",
+   "yours": 56.875,
+   "ref_min": 37.38055133045682,
+   "ref_median": 46.27443870531541,
+   "ref_max": 60.0,
+   "digits": 1,
+   "area": "animation rate",
+   "side": "",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "like theirs",
+   "severity": 0.0
+  },
+  {
+   "check": "Loudness (integrated)",
+   "unit": "LUFS",
+   "yours": null,
+   "ref_min": -15.6,
+   "ref_median": -14.0,
+   "ref_max": -14.0,
+   "digits": 1,
+   "area": "sound",
+   "side": "",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "not measured",
+   "severity": null
+  },
+  {
+   "check": "Loudness range",
+   "unit": "LU",
+   "yours": null,
+   "ref_min": 1.6,
+   "ref_median": 2.4,
+   "ref_max": 3.5,
+   "digits": 1,
+   "area": "sound",
+   "side": "",
+   "exempt": false,
+   "exempt_reason": "",
+   "verdict": "not measured",
+   "severity": null
+  }
+ ],
+ "shots": [],
+ "patterns": [
+  {
+   "id": "P001",
+   "holds": null,
+   "yours": "exempt: language rule",
+   "theirs": "exempt in ink-blender profile",
+   "exempt": true
+  },
+  {
+   "id": "P002",
+   "holds": null,
+   "yours": "no audio track",
+   "theirs": "",
+   "exempt": false
+  },
+  {
+   "id": "P003",
+   "holds": null,
+   "yours": "exempt: language rule",
+   "theirs": "exempt in ink-blender profile",
+   "exempt": true
+  },
+  {
+   "id": "P004",
+   "holds": null,
+   "yours": "exempt: language rule",
+   "theirs": "exempt in ink-blender profile",
+   "exempt": true
+  },
+  {
+   "id": "P007",
+   "holds": null,
+   "yours": "exempt: language rule",
+   "theirs": "exempt in ink-blender profile",
+   "exempt": true
+  },
+  {
+   "id": "P010",
+   "holds": null,
+   "yours": "exempt: language rule",
+   "theirs": "exempt in ink-blender profile",
+   "exempt": true
+  },
+  {
+   "id": "P013",
+   "holds": null,
+   "yours": "exempt: language rule",
+   "theirs": "exempt in ink-blender profile",
+   "exempt": true
+  },
+  {
+   "id": "P015",
+   "holds": null,
+   "yours": "exempt: language rule",
+   "theirs": "exempt in ink-blender profile",
+   "exempt": true
+  },
+  {
+   "id": "P017",
+   "holds": null,
+   "yours": "exempt: language rule",
+   "theirs": "exempt in ink-blender profile",
+   "exempt": true
+  },
+  {
+   "id": "P023",
+   "holds": null,
+   "yours": "exempt: camera-cut rule (0–2 cuts / one-take)",
+   "theirs": "exempt in ink-blender profile",
+   "exempt": true
+  },
+  {
+   "id": "P024",
+   "holds": null,
+   "yours": "exempt: camera-cut rule (0–2 cuts / one-take)",
+   "theirs": "exempt in ink-blender profile",
+   "exempt": true
+  },
+  {
+   "id": "P025",
+   "holds": true,
+   "yours": "frame 0 differs by 4.3 Y′; opening camera speed 96.6 % width/s",
+   "theirs": "0.0–7.0 Y′; 9–156 % width/s",
+   "exempt": false
+  },
+  {
+   "id": "P027",
+   "holds": false,
+   "yours": "last 12 frames at 188.06 % width/s; last frame differs by 4.2 Y′",
+   "theirs": "0.1–7.1 % width/s (9 of 10); within 1.9 Y′",
+   "exempt": false
+  },
+  {
+   "id": "P029",
+   "holds": true,
+   "yours": "camera moving 98",
+   "theirs": "92–100",
+   "exempt": false
+  },
+  {
+   "id": "P030",
+   "holds": null,
+   "yours": "exempt: camera-cut rule (0–2 cuts / one-take)",
+   "theirs": "exempt in ink-blender profile",
+   "exempt": true
+  },
+  {
+   "id": "P031",
+   "holds": null,
+   "yours": "exempt: camera-cut rule (0–2 cuts / one-take)",
+   "theirs": "exempt in ink-blender profile",
+   "exempt": true
+  },
+  {
+   "id": "P037",
+   "holds": null,
+   "yours": "exempt: camera-cut rule (0–2 cuts / one-take)",
+   "theirs": "exempt in ink-blender profile",
+   "exempt": true
+  },
+  {
+   "id": "P038",
+   "holds": null,
+   "yours": "exempt: camera-cut rule (0–2 cuts / one-take)",
+   "theirs": "exempt in ink-blender profile",
+   "exempt": true
+  },
+  {
+   "id": "P041",
+   "holds": true,
+   "yours": "no fade",
+   "theirs": "no fade through black or white",
+   "exempt": false
+  },
+  {
+   "id": "P076",
+   "holds": true,
+   "yours": "new pictures per second 56.9",
+   "theirs": "37.4–60.0",
+   "exempt": false
+  },
+  {
+   "id": "P078",
+   "holds": null,
+   "yours": "exempt: camera-cut rule (0–2 cuts / one-take)",
+   "theirs": "exempt in ink-blender profile",
+   "exempt": true
+  },
+  {
+   "id": "P114",
+   "holds": true,
+   "yours": "brightness 124; contrast 175; saturation 0.49",
+   "theirs": "60–129; 165–201; 0.31–0.57",
+   "exempt": false
+  },
+  {
+   "id": "P125",
+   "holds": null,
+   "yours": "no audio track",
+   "theirs": "",
+   "exempt": false
+  },
+  {
+   "id": "P126",
+   "holds": null,
+   "yours": "no audio track",
+   "theirs": "",
+   "exempt": false
+  },
+  {
+   "id": "P127",
+   "holds": null,
+   "yours": "no audio track",
+   "theirs": "",
+   "exempt": false
+  },
+  {
+   "id": "P128",
+   "holds": null,
+   "yours": "no audio track",
+   "theirs": "",
+   "exempt": false
+  },
+  {
+   "id": "P133",
+   "holds": null,
+   "yours": "exempt: language rule",
+   "theirs": "exempt in ink-blender profile",
+   "exempt": true
+  },
+  {
+   "id": "P136",
+   "holds": null,
+   "yours": "exempt: camera-cut rule (0–2 cuts / one-take)",
+   "theirs": "exempt in ink-blender profile",
+   "exempt": true
+  },
+  {
+   "id": "P141",
+   "holds": true,
+   "yours": "first frame luma 126; camera 96.6 % width/s at the start",
+   "theirs": "first-frame luma 55–147; camera moving from frame 0",
+   "exempt": false
+  },
+  {
+   "id": "P142",
+   "holds": false,
+   "yours": "camera 188.06 % width/s at the end, last frame step 4.2 Y′",
+   "theirs": "camera nearly at rest; no fade",
+   "exempt": false
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+Run: /workspace/Lab/integration/runs/8a20ab024a4f3d455a7ddd9abc64de3382fdaf7c6c352e6ab834d423717a7fca
+1/6 frame 0 • 0.138 fps • ETA 36.2s
+2/6 frame 1 • 0.207 fps • ETA 19.3s
+3/6 frame 2 • 0.245 fps • ETA 12.3s
+4/6 frame 3 • 0.268 fps • ETA 7.5s
+5/6 frame 4 • 0.285 fps • ETA 3.5s
+6/6 frame 5 • 0.302 fps • ETA 0.0s
+{"total": 21.082795570000144, "setup_and_render": 20.33969295399993, "encode_verify": 0.7431026160002148, "workers": 1, "cache_hits": 0, "frames": 6, "sha256": "732c0b4d474cf2a1db36f923ebe9978bfd3157f95dda2ebc1e1f6b0ed46d3535"}
+1/6 frame 0 • 0.084 fps • ETA 59.3s
+2/6 frame 3 • 0.141 fps • ETA 28.3s
+3/6 frame 1 • 0.174 fps • ETA 17.3s
+4/6 frame 4 • 0.213 fps • ETA 9.4s
+5/6 frame 2 • 0.225 fps • ETA 4.5s
+6/6 frame 5 • 0.262 fps • ETA 0.0s
+{"total": 23.70315098500032, "setup_and_render": 23.160084158000245, "encode_verify": 0.5430668270000751, "workers": 2, "cache_hits": 0, "frames": 6, "sha256": "732c0b4d474cf2a1db36f923ebe9978bfd3157f95dda2ebc1e1f6b0ed46d3535"}
+{'frames': 6, 'seconds': {'1': 21.082795570000144, '2': 23.70315098500032}, 'workers': 1}

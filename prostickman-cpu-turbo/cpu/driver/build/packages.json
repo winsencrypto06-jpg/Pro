@@ -1,0 +1,8 @@
+{
+  "libllvm10-10.0.1-hf817b99_2.tar.bz2": {
+    "sha256": "7b9a87c16182647cf589f3c2c46de7d483fee3845683905553dd5ee2d6f67726"
+  },
+  "llvmdev-10.0.1-hf817b99_2.tar.bz2": {
+    "sha256": "937301b99d9c725225dafceaaa028d5189f333f4fa7b898fdcec45e682f63337"
+  }
+}

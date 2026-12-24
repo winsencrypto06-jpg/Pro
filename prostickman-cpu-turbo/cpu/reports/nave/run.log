@@ -1,0 +1,48 @@
+2026-12-23T19:47:09.384Z pw:api => browserType.launch started
+2026-12-23T19:47:09.660Z pw:api <= browserType.launch succeeded
+2026-12-23T19:47:09.664Z pw:api => browser.newPage started
+2026-12-23T19:47:09.933Z pw:api <= browser.newPage succeeded
+2026-12-23T19:47:09.936Z pw:api => page.addInitScript started
+2026-12-23T19:47:09.942Z pw:api <= page.addInitScript succeeded
+2026-12-23T19:47:09.946Z pw:api => page.goto started
+2026-12-23T19:47:09.949Z pw:api navigating to "http://127.0.0.1:43989/kit/film_page.html", waiting until "load"
+2026-12-23T19:47:09.983Z pw:api   "commit" event fired
+2026-12-23T19:47:09.986Z pw:api   navigated to "http://127.0.0.1:43989/kit/film_page.html"
+render_gpu: film.js patch did not find its place: void main(){ vec3 c = texture2D(tC, vUv).rgb; float l = dot(
+2026-12-23T19:47:10.169Z pw:api   "domcontentloaded" event fired
+2026-12-23T19:47:10.170Z pw:api   "load" event fired
+2026-12-23T19:47:10.170Z pw:api <= page.goto succeeded
+2026-12-23T19:47:10.178Z pw:api => page.evaluate started
+[page] [GroupMarkerNotSet(crbug.com/242999)!:A0301C00BC120000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
+2026-12-23T19:47:11.312Z pw:api   "networkidle" event fired
+2026-12-23T19:47:11.347Z pw:api <= page.evaluate succeeded
+2026-12-23T19:47:11.347Z pw:api => page.evaluate started
+2026-12-23T19:47:11.547Z pw:api <= page.evaluate succeeded
+WebGL renderer: ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)  |  vendor: Google Inc. (Google)  |  WebGL 2.0 (OpenGL ES 3.0 Chromium)  |  browser 131.0.6778.33  |  mode software, grab screenshot
+film: 460 frames at 30 fps, 540x960, cast master, kid, lady
+animatic: 920 frames at 60 fps (plan 460 frames at 30 fps)
+2026-12-23T19:47:11.548Z pw:api => page.evaluate started
+2026-12-23T19:47:13.154Z pw:api <= page.evaluate succeeded
+2026-12-23T19:47:13.161Z pw:api => locator.screenshot started
+2026-12-23T19:47:13.185Z pw:api waiting for locator('#stage')
+2026-12-23T19:47:18.721Z pw:api   locator resolved to visible <div id="stage">…</div>
+2026-12-23T19:47:18.750Z pw:api taking element screenshot
+2026-12-23T19:47:18.764Z pw:api waiting for fonts to load...
+2026-12-23T19:47:18.765Z pw:api fonts loaded
+2026-12-23T19:47:18.766Z pw:api attempting scroll into view action
+2026-12-23T19:47:18.766Z pw:api   waiting for element to be stable
+2026-12-23T19:47:19.025Z pw:api <= locator.screenshot succeeded
+2026-12-23T19:47:19.029Z pw:api => page.evaluate started
+2026-12-23T19:47:19.131Z pw:api <= page.evaluate succeeded
+2026-12-23T19:47:19.135Z pw:api => locator.screenshot started
+2026-12-23T19:47:19.138Z pw:api waiting for locator('#stage')
+2026-12-23T19:47:21.928Z pw:api   locator resolved to visible <div id="stage">…</div>
+2026-12-23T19:47:21.942Z pw:api taking element screenshot
+2026-12-23T19:47:21.944Z pw:api waiting for fonts to load...
+2026-12-23T19:47:21.950Z pw:api fonts loaded
+2026-12-23T19:47:21.950Z pw:api attempting scroll into view action
+2026-12-23T19:47:21.950Z pw:api   waiting for element to be stable
+2026-12-23T19:47:22.175Z pw:api <= locator.screenshot succeeded
+animatic -> /workspace/Lab/nave/out/animatic_part.mp4  (2 frames, 5553 ms/frame, silent: no voice/voice.wav)
+2026-12-23T19:47:22.654Z pw:api => browser.close started
+2026-12-23T19:47:22.741Z pw:api <= browser.close succeeded

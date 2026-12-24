@@ -1,0 +1,18 @@
+Run: /workspace/Lab/v13/work-cap1/runs/30c8ecb6e2dacc578b3f2d5e0f656388fb554a680bf8c302575457a6735d2935
+1/16 frame 0 • 0.065 fps • ETA 231.4s
+2/16 frame 1 • 0.113 fps • ETA 124.0s
+3/16 frame 2 • 0.150 fps • ETA 86.6s
+4/16 frame 3 • 0.180 fps • ETA 66.7s
+5/16 frame 4 • 0.202 fps • ETA 54.4s
+6/16 frame 5 • 0.222 fps • ETA 45.0s
+7/16 frame 6 • 0.237 fps • ETA 37.9s
+8/16 frame 7 • 0.252 fps • ETA 31.7s
+9/16 frame 8 • 0.265 fps • ETA 26.4s
+10/16 frame 9 • 0.276 fps • ETA 21.8s
+11/16 frame 10 • 0.286 fps • ETA 17.5s
+12/16 frame 11 • 0.294 fps • ETA 13.6s
+13/16 frame 12 • 0.302 fps • ETA 9.9s
+14/16 frame 13 • 0.309 fps • ETA 6.5s
+15/16 frame 14 • 0.315 fps • ETA 3.2s
+16/16 frame 15 • 0.322 fps • ETA 0.0s
+{"total": 55.58298659100001, "setup_and_render": 54.28887434600006, "encode_verify": 1.2941122449999511, "workers": 1, "cache_hits": 0, "frames": 16, "sha256": "6073e987429b1c3c4bec38ec39fb188b85992b77124eaf0546a1b5cad8865d80"}

@@ -1,0 +1,8 @@
+0d8163f43acde9a73c2a33605353a4f1bc4798745a8b1d73183b28e5b435ae28  wheels/numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+fffb8ae78d8af97f849404f21411c95062db1496aeb3e56f146f0355c9989319  wheels/pandas-2.2.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+42d63be3af4f9b951b199b0a9d23365d37ab14687e6d77b74940432c8515c4ca  wheels/pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+076a2d2f923fd4821644f5ba89f059523da90dc9014e85f8e45a5774ca5bc6f9  wheels/psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl
+a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c  wheels/python_dateutil-4.0.0-py3-none-any.whl
+7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3  wheels/pytz-2026.6-py2.py3-none-any.whl
+9eeb9b5f5997f75507814ed9d298ab23f62cf79f5a3ef90031b1ee2506abdb5b  wheels/scipy-1.17.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec  wheels/tzdata-2026.6-py2.py3-none-any.whl

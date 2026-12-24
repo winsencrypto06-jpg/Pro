@@ -1,0 +1,106 @@
+{
+  "canvas": {
+    "seconds": 22.58892594400004,
+    "cpu_s": 59.48,
+    "mean_cores": 2.633148656445916,
+    "peak_tree_rss": 794472448,
+    "read": 0,
+    "written": 33607680,
+    "exit": 0,
+    "encode_and_close": 0.8762014850001378,
+    "mp4": "732c0b4d474cf2a1db36f923ebe9978bfd3157f95dda2ebc1e1f6b0ed46d3535"
+  },
+  "golden": {
+    "seconds": 1305.08284487,
+    "cpu_s": 4335.05,
+    "mean_cores": 3.321666526412595,
+    "peak_tree_rss": 1327894528,
+    "read": 65536,
+    "written": 1273896960,
+    "exit": 0,
+    "encode_and_close": 16.284003514000233,
+    "mp4": "06e47d2084b16d202c987913cba11dc94e1bbd4f637ae588ea08bc506166404f"
+  },
+  "night": {
+    "seconds": 24.819564473000355,
+    "cpu_s": 59.91,
+    "mean_cores": 2.4138215666585254,
+    "peak_tree_rss": 825098240,
+    "read": 0,
+    "written": 40181760,
+    "exit": 0,
+    "encode_and_close": 0.6166818140000032,
+    "mp4": "7f489b4d36a9c166db495eaff27f024aaaf817844fcf26d3aa3143c0cc2d1fee"
+  },
+  "base1080": {
+    "seconds": 50.26615516900006,
+    "cpu_s": 148.79,
+    "mean_cores": 2.960043383062669,
+    "peak_tree_rss": 1214693376,
+    "read": 0,
+    "written": 136732672,
+    "exit": 0,
+    "encode_and_close": 1.0077363890000015,
+    "mp4": "a5eebc03dc3040c6f94c0ce2d087b8c5db0e692a35f78ce03837b6b210762da5"
+  },
+  "nave": {
+    "seconds": 14.144415517999732,
+    "cpu_s": 31.74,
+    "mean_cores": 2.2439951625861587,
+    "peak_tree_rss": 795181056,
+    "read": 0,
+    "written": 29134848,
+    "exit": 0,
+    "encode_and_close": 0.4797251330001018,
+    "mp4": "4e00b85157888e30c28b05c32ba09daa00504533fdb82c02fc05192df6e84435"
+  },
+  "lazy": {
+    "seconds": 25.316026942999997,
+    "cpu_s": 64.57000000000001,
+    "mean_cores": 2.550558195619788,
+    "peak_tree_rss": 737402880,
+    "read": 0,
+    "written": 45064192,
+    "exit": 0
+  },
+  "turbo1080": {
+    "seconds": 51.40642202199979,
+    "cpu_s": 150.94,
+    "mean_cores": 2.936209019476283,
+    "peak_tree_rss": 1127063552,
+    "read": 0,
+    "written": 143187968,
+    "exit": 0
+  },
+  "base540": {
+    "seconds": 20.67442045300004,
+    "cpu_s": 57.42,
+    "mean_cores": 2.777345083531367,
+    "peak_tree_rss": 779370496,
+    "read": 0,
+    "written": 38764544,
+    "exit": 0,
+    "encode_and_close": 0.7081531249998534,
+    "mp4": "732c0b4d474cf2a1db36f923ebe9978bfd3157f95dda2ebc1e1f6b0ed46d3535"
+  },
+  "preview": {
+    "seconds": 1312.8484662100004,
+    "cpu_s": 4432.51,
+    "mean_cores": 3.376254087264162,
+    "peak_tree_rss": 1129275392,
+    "read": 98304,
+    "written": 1384382464,
+    "exit": 0
+  },
+  "indoor": {
+    "seconds": 13.112972525999794,
+    "cpu_s": 27.11,
+    "mean_cores": 2.0674183482232995,
+    "peak_tree_rss": 774041600,
+    "read": 53248,
+    "written": 33648640,
+    "exit": 0,
+    "encode_and_close": 0.6099018180002531,
+    "mp4": "d511c8b0ef458e9f63cd9dd73c926dbe97fbecadb4e460f5206a6693c6a3a5b3"
+  }
+}

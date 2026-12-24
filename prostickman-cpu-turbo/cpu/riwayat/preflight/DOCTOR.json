@@ -1,0 +1,148 @@
+{
+  "scope": "Environment probes only. No engine baseline or production settings.",
+  "python": "3.12.14",
+  "errors": {},
+  "system": {
+    "os": "Debian GNU/Linux 13 (trixie)",
+    "arch": "x86_64",
+    "logical_cpus": 5,
+    "physical_cores_visible": 5,
+    "affinity": 5,
+    "cpu_max": "400000 100000",
+    "cpu_quota": 4.0,
+    "effective_cpu_upper_bound": 4.0,
+    "ram_bytes": 35743723520,
+    "memory_max": "34359738368",
+    "usable_ram_upper_bound_bytes": 34359738368,
+    "available_host_ram_bytes": 34859253760,
+    "cgroup_memory_current_bytes": "275750912",
+    "disk_free_bytes": 64132558848,
+    "gpu_device_nodes": []
+  },
+  "python_psutil": "7.2.2",
+  "python_playwright": "1.62.0",
+  "node": "v24.22.3",
+  "blender": "Blender 4.3.2",
+  "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "ffprobe": "ffprobe version 7.1.5-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers",
+  "webgl": {
+    "playwright": "1.62.1",
+    "executablePath": "/usr/bin/chromium",
+    "chromium": "156.0.8078.79",
+    "flags": [
+      "--use-gl=angle",
+      "--use-angle=swiftshader",
+      "--enable-unsafe-swiftshader"
+    ],
+    "probes": [
+      {
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "size": [
+          540,
+          960
+        ],
+        "samples": 4,
+        "readback": [
+          [
+            255,
+            0,
+            0,
+            255
+          ],
+          [
+            0,
+            255,
+            0,
+            255
+          ],
+          [
+            0,
+            0,
+            255,
+            255
+          ]
+        ]
+      },
+      {
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "size": [
+          1080,
+          1920
+        ],
+        "samples": 4,
+        "readback": [
+          [
+            255,
+            0,
+            0,
+            255
+          ],
+          [
+            0,
+            255,
+            0,
+            255
+          ],
+          [
+            0,
+            0,
+            255,
+            255
+          ]
+        ]
+      }
+    ]
+  },
+  "video_540": {
+    "size": [
+      540,
+      960
+    ],
+    "frame_hashes_rgb24": [
+      "48451ddda12449b68fd59eec43db8e37e5124426686cee4af6f5fb52b855929d",
+      "707fb259b0b0e83114c203bc6f6ad056496b69973aa1bf27bb30662f820fd297",
+      "15b8c7257607fc44612bf744f12066cc9cbb314f746f945a5283e027d9107eee"
+    ],
+    "pts": [
+      0,
+      1000,
+      2000
+    ],
+    "stream": {
+      "width": 540,
+      "height": 960,
+      "avg_frame_rate": "60/1",
+      "time_base": "1/60000",
+      "duration_ts": 3000
+    },
+    "codec_test_only": "libx264rgb CRF 0",
+    "exact": true
+  },
+  "video_1080": {
+    "size": [
+      1080,
+      1920
+    ],
+    "frame_hashes_rgb24": [
+      "30299cd4ee956128bb4438ea65480302980169a9a9274688605058256487d9c0",
+      "ee49e0cc066f9b270cceb466481226321e43f0a8554ee5ec6fd7779478d02021",
+      "8b6aa4a3f470a4d690145898a6dd5512bc71f63dc606be782c9279c4bbf8daaa"
+    ],
+    "pts": [
+      0,
+      1000,
+      2000
+    ],
+    "stream": {
+      "width": 1080,
+      "height": 1920,
+      "avg_frame_rate": "60/1",
+      "time_base": "1/60000",
+      "duration_ts": 3000
+    },
+    "codec_test_only": "libx264rgb CRF 0",
+    "exact": true
+  }
+}

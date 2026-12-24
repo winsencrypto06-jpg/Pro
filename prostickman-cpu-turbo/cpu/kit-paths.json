@@ -1,0 +1,7 @@
+{
+  "INSTALL.md": "INSTALL-ASLI.md",
+  "README.md": "README-ASLI.md",
+  "SKILL.md": "PANDUAN-ASLI.md",
+  "START_HERE.md": "START_HERE-ASLI.md",
+  "tools/refresh_installed_skill.py": "references/asli/refresh_installed_skill.py.txt"
+}

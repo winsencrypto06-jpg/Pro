@@ -1,0 +1,19 @@
+{
+  "driver_sha256": "66321b99621288b068dd7f90fa8fe176f467a8ef20a99f3e01439e58255bd7d3",
+  "installed_copy_verified": true,
+  "original_files": 1206,
+  "original_sha256": "dc0b188727049c570d3fdf255f2f12f48894d34aa130dc7713266c64abab70d9",
+  "packages": {
+    "Pillow": "13.0.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "psutil": "7.2.2",
+    "scipy": "1.17.0"
+  },
+  "reference_and_dev": "0cee52e9f3ba590280b688ce95cfd865fd1b4022e00151437b04b91fe93ff24e",
+  "verified_unchanged": {
+    "driver/": 24,
+    "previews/": 21,
+    "reports/v13/": 177
+  }
+}

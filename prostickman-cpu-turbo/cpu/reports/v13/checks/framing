@@ -1,0 +1,3 @@
+frame_checks: proposal/film.json  155 of 460 frames (rests f23-40 f84-98 f151-162 f201-215 f240-251 f316-332 f348-366 f385-403 f434-459)  cast master, kid, lady
+result who            rest         check         number    worst at  bad frames what                                                      
+0 FAIL, 0 WARN, 39 PASS (21.7 s, scan 5 s)  ->  /workspace/Lab/v13/proposal/out/frame_checks.md

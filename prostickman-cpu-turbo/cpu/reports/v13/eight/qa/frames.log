@@ -1,0 +1,4 @@
+frame_checks: project/film.json  155 of 460 frames (rests f23-40 f84-98 f151-162 f201-215 f240-251 f316-332 f348-366 f385-403 f434-459)  cast master, kid, lady
+result who            rest         check         number    worst at  bad frames what                                                      
+FAIL   lady           f151-162     head_cut      95 %      f162      10/12      cut by the top edge                                       
+1 FAIL, 0 WARN, 37 PASS (20.8 s, scan 4.7 s)  ->  /workspace/Lab/v13/work-eight/runs/ddaa667466eb915b797fbab80318b8f5124835d4e83ad155b8ef996292de8db5/qa-1798119104429904389/project/out/frame_checks.md, 1 crops in /workspace/Lab/v13/work-eight/runs/ddaa667466eb915b797fbab80318b8f5124835d4e83ad155b8ef996292de8db5/qa-1798119104429904389/project/out/frame_checks

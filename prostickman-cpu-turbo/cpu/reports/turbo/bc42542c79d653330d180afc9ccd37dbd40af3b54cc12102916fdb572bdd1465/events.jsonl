@@ -1,0 +1,10 @@
+{"kind": "launch", "ms": 542.3151290000001, "worker": "worker-1798053493341214527-0.log"}
+{"kind": "browser", "ms": 942.4952640000001, "worker": "worker-1798053493341214527-0.log"}
+{"kind": "scene", "ms": 1205.349974, "worker": "worker-1798053493341214527-0.log"}
+{"kind": "ready", "ms": 1693.187574, "glInfo": {"vendor": "Google Inc. (Google)", "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)", "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)", "maxTex": 8192, "maxSamples": 4, "aa": true}, "info": {"frames": 460, "fps": 30, "W": 540, "H": 960, "cast": ["master", "kid", "lady"], "places": ["platform"]}, "browser": "131.0.6778.33", "cache": "/workspace/Lab/integration/runs/bc42542c79d653330d180afc9ccd37dbd40af3b54cc12102916fdb572bdd1465/tmpdek78huf/0/puppets", "worker": "worker-1798053493341214527-0.log"}
+{"kind": "frame", "ms": 7086.636855, "g": 0, "f": 0, "draw": 762.347716, "capture": 4630.472134, "write": 0.518514999999752, "worker": "worker-1798053493341214527-0.log"}
+{"kind": "frame", "ms": 9664.106865000002, "g": 1, "f": 0.5, "draw": 48.404169999999795, "capture": 2528.58835, "write": 0.4124950000004901, "worker": "worker-1798053493341214527-0.log"}
+{"kind": "frame", "ms": 12278.415144, "g": 2, "f": 1, "draw": 57.62650200000098, "capture": 2556.2984259999994, "write": 0.3243829999992158, "worker": "worker-1798053493341214527-0.log"}
+{"kind": "frame", "ms": 15039.173187, "g": 3, "f": 1.5, "draw": 53.825410999999804, "capture": 2703.9860009999993, "write": 2.8948309999996127, "worker": "worker-1798053493341214527-0.log"}
+{"kind": "frame", "ms": 17616.88606, "g": 4, "f": 2, "draw": 27.191398000000845, "capture": 2546.515455999999, "write": 3.761967000002187, "worker": "worker-1798053493341214527-0.log"}
+{"kind": "frame", "ms": 20178.65633, "g": 5, "f": 2.5, "draw": 19.082140000002255, "capture": 2541.6211189999995, "write": 0.9668209999981627, "worker": "worker-1798053493341214527-0.log"}

@@ -1,0 +1,196 @@
+{
+ "gates": [
+  {
+   "group": "camera",
+   "name": "camera at rest (< 2 px/f), % of frames",
+   "value": 37.79,
+   "status": "PASS",
+   "target": ">= 30 (Rick median 32) [Rick 5.65-58.02]",
+   "fix": ""
+  },
+  {
+   "group": "camera",
+   "name": "rests per 10 s",
+   "value": 5.0,
+   "status": "FAIL",
+   "target": "2.2-3.8, aim 3 (Rick median 3.1; Railroads 2.5, Roller Coasters 2.7) [Rick 0.87-4.74]",
+   "fix": "too few: break long travels with a resting station; too many: station hopping, merge stations and let one move flow through them"
+  },
+  {
+   "group": "camera",
+   "name": "rest length median, s",
+   "value": 0.67,
+   "status": "PASS",
+   "target": ">= 0.6 (Rick 0.62) [Rick 0.37-1.28]",
+   "fix": ""
+  },
+  {
+   "group": "camera",
+   "name": "travel length p90, s",
+   "value": 1.35,
+   "status": "FAIL",
+   "target": "2.1-6.3 (Rick median 3.0; Railroads and Roller Coasters 4.7). CB 2026-11-10: the scene decides, but some moves must flow [Rick 1.73-9.52]",
+   "fix": "under 2.1: every move is a short hop, let one or two moves follow something through the set for 4-5 s; over 6.3: insert a rest inside the longest moves"
+  },
+  {
+   "group": "camera",
+   "name": "speed median, px/f",
+   "value": 4.39,
+   "status": "PASS",
+   "target": "about 4 (Rick 4.1) [Rick 1.55-14.11]",
+   "fix": ""
+  },
+  {
+   "group": "camera",
+   "name": "speed p90, px/f",
+   "value": 27.54,
+   "status": "WARN",
+   "target": "<= 25 (Rick 23) [Rick 9.80-33.84]",
+   "fix": "give fast travels more frames"
+  },
+  {
+   "group": "camera",
+   "name": "cuts per 10 s",
+   "value": 0.0,
+   "status": "PASS",
+   "target": "<= 0.9, aim 0.4 [Rick 0.00-2.50]",
+   "fix": ""
+  },
+  {
+   "group": "camera",
+   "name": "roll rate p99, deg/f",
+   "value": 0.9,
+   "status": "PASS",
+   "target": "<= 1.1 (Rick 1.08) [Rick 0.26-3.02]",
+   "fix": ""
+  },
+  {
+   "group": "camera",
+   "name": "whips per minute",
+   "value": 7.5,
+   "status": "PASS",
+   "target": "<= 10 (Rick 5.8) [Rick 0.00-11.77]",
+   "fix": ""
+  },
+  {
+   "group": "camera",
+   "name": "camera at rest on long words, %",
+   "value": 50.0,
+   "status": "PASS",
+   "target": ">= 30 (Rick 33; CB: nouns land at rest) [Rick 2.38-52.87]",
+   "fix": ""
+  },
+  {
+   "group": "camera",
+   "name": "voice pace, words per second",
+   "value": 3.73,
+   "status": "PASS",
+   "target": "3.5-4.5 (Rick 3.7) [Rick 3.36-4.06]",
+   "fix": ""
+  },
+  {
+   "group": "camera",
+   "name": "camera dead still (< 0.3 px/f), % of frames",
+   "value": 16.7,
+   "status": "PASS",
+   "target": "<= 21, aim 9 (Rick 9.3) [Rick 1.16-28.76]",
+   "fix": ""
+  },
+  {
+   "group": "scan",
+   "name": "frozen spans (camera and picture still 12+ f)",
+   "value": 0,
+   "status": "PASS",
+   "target": "0: every long hold has a creep or something moving",
+   "fix": ""
+  },
+  {
+   "group": "scan",
+   "name": "travels longer than 7 s",
+   "value": 0,
+   "status": "PASS",
+   "target": "0 (a flowing move of 3-7 s is wanted since 2026-11-10; Rick's long travels reach 4.8-9.5 s)",
+   "fix": ""
+  },
+  {
+   "group": "scan",
+   "name": "one-frame flashes or A-B-A flickers",
+   "value": 0,
+   "status": "PASS",
+   "target": "0 unplanned (planned flashes and washes are fine: confirm each)",
+   "fix": ""
+  },
+  {
+   "group": "scan",
+   "name": "picture jumps the plan does not explain (not a planned cut, mood change, effect or kick)",
+   "value": 0,
+   "status": "PASS",
+   "target": "0",
+   "fix": ""
+  },
+  {
+   "group": "plan",
+   "name": "rest share: plan 47 % vs picture 38 %",
+   "value": 9.2,
+   "status": "PASS",
+   "target": "within 12 points",
+   "fix": ""
+  },
+  {
+   "group": "plan",
+   "name": "plan gates failing (tools/film_plan.py check)",
+   "value": 0,
+   "status": "PASS",
+   "target": "0",
+   "fix": ""
+  },
+  {
+   "group": "faces",
+   "name": "first face, s",
+   "value": 0.0,
+   "status": "PASS",
+   "target": "<= 1.5",
+   "fix": ""
+  },
+  {
+   "group": "faces",
+   "name": "longest stretch without a face, s",
+   "value": 0.2,
+   "status": "PASS",
+   "target": "<= 6",
+   "fix": ""
+  },
+  {
+   "group": "faces",
+   "name": "head centres inside the caption band, %",
+   "value": 2.2,
+   "status": "PASS",
+   "target": "<= 3 (Rick 2.7)",
+   "fix": ""
+  }
+ ],
+ "numbers": {
+  "dur": 8.0,
+  "cuts_10s": 0.0,
+  "p50": 4.385303511352301,
+  "p90": 27.541521959689703,
+  "peak": 45.994749231980016,
+  "pct_hold03": 16.701461377870565,
+  "pct_settled": 37.78705636743215,
+  "holds_10s": 5.0,
+  "hold_p50": 0.6666666666666666,
+  "hold_p90": 1.0033333333333334,
+  "hold_max": 1.1333333333333333,
+  "travel_p50": 0.8833333333333333,
+  "travel_p90": 1.35,
+  "travel_max": 1.4833333333333334,
+  "travels_over_3s": [],
+  "frozen_over_12f": [],
+  "words_per_s": 3.73387644263408,
+  "settled_at_longword": 50.0,
+  "roll_rate_p99": 0.9004439422972191,
+  "roll_drift_deg": 11.614405259991875,
+  "whips_min": 7.5,
+  "zoom_peak_p90": 3.29750113728086
+ }
+}

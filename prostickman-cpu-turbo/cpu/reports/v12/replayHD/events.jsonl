@@ -1,0 +1,16 @@
+{"kind": "launch", "ms": 676.3250780000001, "worker": "worker-1798115590432213418-0.log"}
+{"kind": "browser", "ms": 1304.231929, "worker": "worker-1798115590432213418-0.log"}
+{"kind": "scene", "ms": 1678.732484, "worker": "worker-1798115590432213418-0.log"}
+{"kind": "ready", "ms": 2595.751461, "glInfo": {"vendor": "Google Inc. (Google)", "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.1) (0x0000C0DE)), SwiftShader driver)", "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)", "maxTex": 8192, "maxSamples": 4, "aa": true}, "info": {"frames": 460, "fps": 30, "W": 1080, "H": 1920, "cast": ["master", "kid", "lady"], "places": ["platform"]}, "browser": "131.0.6778.33", "cache": "/workspace/Lab/v12/work-replayHD/runs/1169bafe11e9d80d5cfe5c9459b0ab29014dc64beca4bab06d2bb31637d59ad0/tmpka822l12/0/puppets", "worker": "worker-1798115590432213418-0.log"}
+{"kind": "warm", "ms": 4296.945629, "g": 0, "draw": 1701.0267800000001, "worker": "worker-1798115590432213418-0.log"}
+{"kind": "warm", "ms": 21133.127110999998, "g": 1, "draw": 16836.06078, "worker": "worker-1798115590432213418-0.log"}
+{"kind": "warm", "ms": 28996.857599, "g": 2, "draw": 7863.572533000002, "worker": "worker-1798115590432213418-0.log"}
+{"kind": "warm", "ms": 29197.886893, "g": 3, "draw": 197.83954799999992, "worker": "worker-1798115590432213418-0.log"}
+{"kind": "warm", "ms": 44345.030105000005, "g": 4, "draw": 15146.952502000004, "worker": "worker-1798115590432213418-0.log"}
+{"kind": "warm", "ms": 52088.601143, "g": 5, "draw": 7743.429152999997, "worker": "worker-1798115590432213418-0.log"}
+{"kind": "warm", "ms": 52243.111079, "g": 6, "draw": 151.18235800000548, "worker": "worker-1798115590432213418-0.log"}
+{"kind": "warm", "ms": 67558.246545, "g": 7, "draw": 15314.989063, "worker": "worker-1798115590432213418-0.log"}
+{"kind": "warm", "ms": 75239.740001, "g": 8, "draw": 7681.379323999994, "worker": "worker-1798115590432213418-0.log"}
+{"kind": "warm", "ms": 83140.05980399999, "g": 9, "draw": 7900.177710000004, "worker": "worker-1798115590432213418-0.log"}
+{"kind": "warm", "ms": 83225.97332599999, "g": 10, "draw": 85.72080100000312, "worker": "worker-1798115590432213418-0.log"}
+{"kind": "frame", "ms": 106801.096549, "g": 11, "f": 5.5, "caption": {"txt": "station", "x": 540, "y": 1420.8, "t": 0.18333333333333332}, "draw": 14989.527754999988, "capture": 8570.959688000003, "write": 7.209390999996685, "worker": "worker-1798115590432213418-0.log"}

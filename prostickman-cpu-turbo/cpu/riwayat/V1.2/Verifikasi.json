@@ -1,0 +1,119 @@
+{
+  "package": "ProStickman-CPU-Turbo-V1.2.zip",
+  "sha256": "ea85e29edd717625058475dec6e8c6601a650dd60ad55ce4228c1f28dd89e019",
+  "files_in_zip": 646,
+  "resume": {
+    "verify-540": {
+      "total": 7.2182308109998985,
+      "workers": 0,
+      "cache_hits": 480,
+      "frames": 480,
+      "sha256": "06e47d2084b16d202c987913cba11dc94e1bbd4f637ae588ea08bc506166404f",
+      "encode_verify": 0,
+      "production_locked": true,
+      "source_qc_passed": false
+    },
+    "verify-1080": {
+      "total": 8.652903145999971,
+      "workers": 0,
+      "cache_hits": 480,
+      "frames": 480,
+      "sha256": "8f19272dcb348fee57c440691ad156f154e6e4773a4eeec8ebb24d4a52a3d937",
+      "encode_verify": 0,
+      "production_locked": true,
+      "source_qc_passed": false
+    },
+    "verified-repair": {
+      "total": 9.100030600999958,
+      "workers": 0,
+      "cache_hits": 480,
+      "frames": 480,
+      "sha256": "8f19272dcb348fee57c440691ad156f154e6e4773a4eeec8ebb24d4a52a3d937",
+      "encode_verify": 0,
+      "production_locked": true,
+      "source_qc_passed": false
+    }
+  },
+  "verified_media": {
+    "Original-1080": {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "60/1",
+      "time_base": "1/15360",
+      "duration_ts": 122880,
+      "frames": 480,
+      "sha256": "8f19272dcb348fee57c440691ad156f154e6e4773a4eeec8ebb24d4a52a3d937"
+    },
+    "Original-540": {
+      "codec_name": "h264",
+      "width": 540,
+      "height": 960,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "60/1",
+      "time_base": "1/15360",
+      "duration_ts": 122880,
+      "frames": 480,
+      "sha256": "06e47d2084b16d202c987913cba11dc94e1bbd4f637ae588ea08bc506166404f"
+    },
+    "Turbo-1080": {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "60/1",
+      "time_base": "1/15360",
+      "duration_ts": 122880,
+      "frames": 480,
+      "sha256": "8f19272dcb348fee57c440691ad156f154e6e4773a4eeec8ebb24d4a52a3d937"
+    },
+    "Turbo-540": {
+      "codec_name": "h264",
+      "width": 540,
+      "height": 960,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "60/1",
+      "time_base": "1/15360",
+      "duration_ts": 122880,
+      "frames": 480,
+      "sha256": "06e47d2084b16d202c987913cba11dc94e1bbd4f637ae588ea08bc506166404f"
+    },
+    "Usulan-Kamera-540": {
+      "codec_name": "h264",
+      "width": 540,
+      "height": 960,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "60/1",
+      "time_base": "1/15360",
+      "duration_ts": 6144,
+      "frames": 24,
+      "sha256": "da6932601ff3c7c1e7ed5b19f860c9a3081a4f96301012e053c6d2d83b1cf456"
+    },
+    "Revisi-56": {
+      "codec_name": "h264",
+      "width": 540,
+      "height": 960,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "60/1",
+      "time_base": "1/15360",
+      "duration_ts": 14336,
+      "frames": 56,
+      "sha256": "2fdb84fc33e120e22206ccb3b2e9964a0fc43e2c85167d01c3fe48984c662a87"
+    }
+  },
+  "production_rendered": false,
+  "source": {
+    "protected_skill_files": 1206,
+    "verified_total_including_BACA_DULU": 1207,
+    "archive_sha256": "dc0b188727049c570d3fdf255f2f12f48894d34aa130dc7713266c64abab70d9",
+    "verified_dev": "0cee52e9f3ba590280b688ce95cfd865fd1b4022e00151437b04b91fe93ff24e",
+    "modified_originals": []
+  },
+  "internal_checksums_verified": 645,
+  "selftest": {
+    "Debian": 46,
+    "Ubuntu_container": 46,
+    "Debian_unpacked": 46
+  }
+}

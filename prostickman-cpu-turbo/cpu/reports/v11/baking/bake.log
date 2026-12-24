@@ -1,0 +1,13 @@
+Blender 4.3.2
+Fra:1 Mem:234.35M (Peak 234.35M) | Time:499460:10:57.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | Plane
+Fra:1 Mem:234.35M (Peak 234.35M) | Time:499460:10:57.30 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:234.35M (Peak 234.35M) | Time:499460:10:57.30 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading wood_grain_846c58_col
+Fra:1 Mem:234.35M (Peak 778.46M) | Time:499460:12:36.89 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | Plane
+Fra:1 Mem:234.35M (Peak 778.46M) | Time:499460:12:36.89 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:234.35M (Peak 778.46M) | Time:499460:12:36.89 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading wood_grain_846c58_nrm
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+baked wood_grain_846c58  (218 s)
+BAKED 1 materials -> /workspace/Lab/v11/baking/store/materials/tmpjmc5zvex/entry/maps in 218 s
+
+Blender quit

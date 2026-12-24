@@ -1,0 +1,782 @@
+{
+ "summary": {
+  "film": "/workspace/Lab/v13/proposal/film.json",
+  "frames_in_film": 460,
+  "frames_checked": 155,
+  "rests": [
+   "f23-40",
+   "f84-98",
+   "f151-162",
+   "f201-215",
+   "f240-251",
+   "f316-332",
+   "f348-366",
+   "f385-403",
+   "f434-459"
+  ],
+  "cast": [
+   "master",
+   "kid",
+   "lady"
+  ],
+  "fail": 0,
+  "warn": 0,
+  "pass": 39,
+  "seconds": 21.7,
+  "scan_seconds": 5,
+  "pose_seconds": 3.5,
+  "moving_exempt": 0,
+  "ms": {
+   "render": 3505.5,
+   "art": 541.0999999996275,
+   "face": 30.199999999720603,
+   "inside": 1.7999999993480742,
+   "feet": 23.600000000558794,
+   "body": 236.3000000002794
+  },
+  "settings": {
+   "heldNames": [
+    "watch"
+   ],
+   "crops": 12,
+   "skipName": "[aturan internal dihilangkan]",
+   "headOut": 0.02,
+   "headFull": 0.97,
+   "bodyLo": 0.15,
+   "bodyHi": 0.85,
+   "faceEps": 0.03,
+   "footTol": 0.04,
+   "footReach": 0.25,
+   "footUp": 0.5,
+   "footDown": 3,
+   "moveEps": 0.002,
+   "minBad": 4,
+   "body": true,
+   "debug": false,
+   "bodyUpper": 0.75,
+   "bodyLowSkip": 0.06,
+   "bodyFail": 0.1,
+   "bodyWarn": 0.03,
+   "bodyBand": 0.15,
+   "bodyBandWarn": 0.08,
+   "bodyIn": 0.01,
+   "bodyBehind": 0.08,
+   "seatName": "seat|stool|bench|saddle|sofa|couch",
+   "rest_thr": 0.01,
+   "rest_min": 8
+  },
+  "set_meshes": {
+   "platform": {
+    "solid": 235,
+    "instances": 0,
+    "sky shell": 1
+   }
+  },
+  "notes": [],
+  "page_errors": []
+ },
+ "rows": [
+  {
+   "who": "master",
+   "rest": "f0 (first)",
+   "check": "body_in_mesh",
+   "status": "PASS",
+   "value": 0,
+   "unit": "% of the body inside set geometry",
+   "frame": 0,
+   "bad_frames": 0,
+   "frames": 1,
+   "detail": "",
+   "mark": [
+    68,
+    131,
+    196,
+    427
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f0 (first)",
+   "check": "body_side",
+   "status": "PASS",
+   "value": 100,
+   "unit": "% of width in frame",
+   "frame": 0,
+   "bad_frames": 0,
+   "frames": 1,
+   "detail": "",
+   "mark": [
+    68,
+    131,
+    196,
+    427
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f0 (first)",
+   "check": "head_cut",
+   "status": "PASS",
+   "value": 100,
+   "unit": "% of head+hat in frame",
+   "frame": 0,
+   "bad_frames": 0,
+   "frames": 1,
+   "detail": "",
+   "mark": [
+    89,
+    131,
+    181,
+    226
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f0 (first)",
+   "check": "face_covered",
+   "status": "PASS",
+   "value": 0,
+   "unit": "of 3 face rays blocked",
+   "frame": 0,
+   "bad_frames": 0,
+   "frames": 1,
+   "detail": "",
+   "mark": [
+    89,
+    131,
+    181,
+    226
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f0 (first)",
+   "check": "feet",
+   "status": "PASS",
+   "value": 0,
+   "unit": "cm foot above (+) or inside (-) the surface",
+   "frame": 0,
+   "bad_frames": 0,
+   "frames": 1,
+   "detail": "on platform_slab",
+   "mark": [
+    108,
+    418,
+    123,
+    431
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f1-22 move",
+   "check": "body_in_mesh",
+   "status": "PASS",
+   "value": 0,
+   "unit": "% of the body inside set geometry",
+   "frame": 1,
+   "bad_frames": 0,
+   "frames": 12,
+   "detail": "",
+   "mark": [
+    68,
+    131,
+    196,
+    427
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f23-40",
+   "check": "body_in_mesh",
+   "status": "PASS",
+   "value": 0,
+   "unit": "% of the body inside set geometry",
+   "frame": 23,
+   "bad_frames": 0,
+   "frames": 18,
+   "detail": "",
+   "mark": [
+    59,
+    129,
+    202,
+    469
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f23-40",
+   "check": "body_side",
+   "status": "PASS",
+   "value": 100,
+   "unit": "% of width in frame",
+   "frame": 23,
+   "bad_frames": 0,
+   "frames": 18,
+   "detail": "",
+   "mark": [
+    59,
+    129,
+    202,
+    469
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f23-40",
+   "check": "head_cut",
+   "status": "PASS",
+   "value": 100,
+   "unit": "% of head+hat in frame",
+   "frame": 23,
+   "bad_frames": 0,
+   "frames": 18,
+   "detail": "",
+   "mark": [
+    84,
+    129,
+    186,
+    234
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f23-40",
+   "check": "face_covered",
+   "status": "PASS",
+   "value": 0,
+   "unit": "of 3 face rays blocked",
+   "frame": 23,
+   "bad_frames": 0,
+   "frames": 18,
+   "detail": "",
+   "mark": [
+    84,
+    129,
+    186,
+    234
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f23-40",
+   "check": "feet",
+   "status": "PASS",
+   "value": 0,
+   "unit": "cm foot above (+) or inside (-) the surface",
+   "frame": 23,
+   "bad_frames": 0,
+   "frames": 18,
+   "detail": "on platform_slab",
+   "mark": [
+    105,
+    459,
+    120,
+    472
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f41-83 move",
+   "check": "body_in_mesh",
+   "status": "PASS",
+   "value": 0,
+   "unit": "% of the body inside set geometry",
+   "frame": 41,
+   "bad_frames": 0,
+   "frames": 22,
+   "detail": "",
+   "mark": [
+    57,
+    126,
+    192,
+    474
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f84-98",
+   "check": "body_in_mesh",
+   "status": "PASS",
+   "value": 0,
+   "unit": "% of the body inside set geometry",
+   "frame": 84,
+   "bad_frames": 0,
+   "frames": 15,
+   "detail": "",
+   "mark": [
+    116,
+    137,
+    229,
+    428
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f84-98",
+   "check": "body_side",
+   "status": "PASS",
+   "value": 100,
+   "unit": "% of width in frame",
+   "frame": 84,
+   "bad_frames": 0,
+   "frames": 15,
+   "detail": "",
+   "mark": [
+    116,
+    137,
+    229,
+    428
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f84-98",
+   "check": "head_cut",
+   "status": "PASS",
+   "value": 100,
+   "unit": "% of head+hat in frame",
+   "frame": 84,
+   "bad_frames": 0,
+   "frames": 15,
+   "detail": "",
+   "mark": [
+    131,
+    137,
+    220,
+    232
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f84-98",
+   "check": "face_covered",
+   "status": "PASS",
+   "value": 0,
+   "unit": "of 3 face rays blocked",
+   "frame": 84,
+   "bad_frames": 0,
+   "frames": 15,
+   "detail": "",
+   "mark": [
+    131,
+    137,
+    220,
+    232
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f84-98",
+   "check": "feet",
+   "status": "PASS",
+   "value": 0,
+   "unit": "cm foot above (+) or inside (-) the surface",
+   "frame": 84,
+   "bad_frames": 0,
+   "frames": 15,
+   "detail": "on platform_slab",
+   "mark": [
+    158,
+    417,
+    173,
+    430
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f99-150 move",
+   "check": "body_in_mesh",
+   "status": "PASS",
+   "value": 0,
+   "unit": "% of the body inside set geometry",
+   "frame": 99,
+   "bad_frames": 0,
+   "frames": 13,
+   "detail": "",
+   "mark": [
+    116,
+    137,
+    230,
+    431
+   ]
+  },
+  {
+   "who": "kid",
+   "rest": "f99-150 move",
+   "check": "body_in_mesh",
+   "status": "PASS",
+   "value": 0,
+   "unit": "% of the body inside set geometry",
+   "frame": 121,
+   "bad_frames": 0,
+   "frames": 16,
+   "detail": "",
+   "mark": [
+    -51,
+    231,
+    51,
+    419
+   ]
+  },
+  {
+   "who": "lady",
+   "rest": "f99-150 move",
+   "check": "body_in_mesh",
+   "status": "PASS",
+   "value": 0,
+   "unit": "% of the body inside set geometry",
+   "frame": 127,
+   "bad_frames": 0,
+   "frames": 13,
+   "detail": "",
+   "mark": [
+    -90,
+    131,
+    43,
+    407
+   ]
+  },
+  {
+   "who": "kid",
+   "rest": "f151-162",
+   "check": "body_in_mesh",
+   "status": "PASS",
+   "value": 0,
+   "unit": "% of the body inside set geometry",
+   "frame": 151,
+   "bad_frames": 0,
+   "frames": 12,
+   "detail": "",
+   "mark": [
+    128,
+    136,
+    274,
+    418
+   ]
+  },
+  {
+   "who": "kid",
+   "rest": "f151-162",
+   "check": "head_cut",
+   "status": "PASS",
+   "value": 100,
+   "unit": "% of head+hat in frame",
+   "frame": 151,
+   "bad_frames": 0,
+   "frames": 12,
+   "detail": "",
+   "mark": [
+    131,
+    136,
+    235,
+    251
+   ]
+  },
+  {
+   "who": "kid",
+   "rest": "f151-162",
+   "check": "face_covered",
+   "status": "PASS",
+   "value": 0,
+   "unit": "of 3 face rays blocked",
+   "frame": 151,
+   "bad_frames": 0,
+   "frames": 12,
+   "detail": "",
+   "mark": [
+    131,
+    136,
+    235,
+    251
+   ]
+  },
+  {
+   "who": "lady",
+   "rest": "f151-162",
+   "check": "body_in_mesh",
+   "status": "PASS",
+   "value": 0,
+   "unit": "% of the body inside set geometry",
+   "frame": 151,
+   "bad_frames": 0,
+   "frames": 12,
+   "detail": "",
+   "mark": [
+    20,
+    22,
+    168,
+    387
+   ]
+  },
+  {
+   "who": "lady",
+   "rest": "f151-162",
+   "check": "body_side",
+   "status": "PASS",
+   "value": 100,
+   "unit": "% of width in frame",
+   "frame": 151,
+   "bad_frames": 0,
+   "frames": 12,
+   "detail": "",
+   "mark": [
+    20,
+    22,
+    168,
+    387
+   ]
+  },
+  {
+   "who": "lady",
+   "rest": "f151-162",
+   "check": "head_cut",
+   "status": "PASS",
+   "value": 100,
+   "unit": "% of head+hat in frame",
+   "frame": 151,
+   "bad_frames": 0,
+   "frames": 12,
+   "detail": "",
+   "mark": [
+    35,
+    22,
+    146,
+    158
+   ]
+  },
+  {
+   "who": "lady",
+   "rest": "f151-162",
+   "check": "face_covered",
+   "status": "PASS",
+   "value": 0,
+   "unit": "of 3 face rays blocked",
+   "frame": 151,
+   "bad_frames": 0,
+   "frames": 12,
+   "detail": "",
+   "mark": [
+    35,
+    22,
+    146,
+    158
+   ]
+  },
+  {
+   "who": "lady",
+   "rest": "f151-162",
+   "check": "feet",
+   "status": "PASS",
+   "value": 0,
+   "unit": "cm foot above (+) or inside (-) the surface",
+   "frame": 151,
+   "bad_frames": 0,
+   "frames": 12,
+   "detail": "on platform_slab",
+   "mark": [
+    100,
+    375,
+    115,
+    388
+   ]
+  },
+  {
+   "who": "kid",
+   "rest": "f151-162",
+   "check": "body_side",
+   "status": "PASS",
+   "value": 97,
+   "unit": "% of width in frame",
+   "frame": 153,
+   "bad_frames": 0,
+   "frames": 12,
+   "detail": "cut by the right edge",
+   "mark": [
+    128,
+    135,
+    275,
+    418
+   ]
+  },
+  {
+   "who": "kid",
+   "rest": "f151-162",
+   "check": "feet",
+   "status": "PASS",
+   "value": 0,
+   "unit": "cm foot above (+) or inside (-) the surface",
+   "frame": 153,
+   "bad_frames": 0,
+   "frames": 12,
+   "detail": "on platform_slab",
+   "mark": [
+    157,
+    405,
+    172,
+    418
+   ]
+  },
+  {
+   "who": "kid",
+   "rest": "f163-200 move",
+   "check": "body_in_mesh",
+   "status": "PASS",
+   "value": 0,
+   "unit": "% of the body inside set geometry",
+   "frame": 163,
+   "bad_frames": 0,
+   "frames": 9,
+   "detail": "",
+   "mark": [
+    128,
+    138,
+    254,
+    421
+   ]
+  },
+  {
+   "who": "lady",
+   "rest": "f163-200 move",
+   "check": "body_in_mesh",
+   "status": "PASS",
+   "value": 0,
+   "unit": "% of the body inside set geometry",
+   "frame": 163,
+   "bad_frames": 0,
+   "frames": 7,
+   "detail": "",
+   "mark": [
+    16,
+    12,
+    173,
+    390
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f163-200 move",
+   "check": "body_in_mesh",
+   "status": "PASS",
+   "value": 0,
+   "unit": "% of the body inside set geometry",
+   "frame": 179,
+   "bad_frames": 0,
+   "frames": 12,
+   "detail": "",
+   "mark": [
+    240,
+    -2,
+    506,
+    461
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f201-215",
+   "check": "body_in_mesh",
+   "status": "PASS",
+   "value": 0,
+   "unit": "% of the body inside set geometry",
+   "frame": 201,
+   "bad_frames": 0,
+   "frames": 15,
+   "detail": "",
+   "mark": [
+    22,
+    162,
+    153,
+    417
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f201-215",
+   "check": "body_side",
+   "status": "PASS",
+   "value": 100,
+   "unit": "% of width in frame",
+   "frame": 201,
+   "bad_frames": 0,
+   "frames": 15,
+   "detail": "",
+   "mark": [
+    22,
+    162,
+    153,
+    417
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f201-215",
+   "check": "head_cut",
+   "status": "PASS",
+   "value": 100,
+   "unit": "% of head+hat in frame",
+   "frame": 201,
+   "bad_frames": 0,
+   "frames": 15,
+   "detail": "",
+   "mark": [
+    33,
+    162,
+    115,
+    242
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f201-215",
+   "check": "face_covered",
+   "status": "PASS",
+   "value": 0,
+   "unit": "of 3 face rays blocked",
+   "frame": 201,
+   "bad_frames": 0,
+   "frames": 15,
+   "detail": "",
+   "mark": [
+    33,
+    162,
+    115,
+    242
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f201-215",
+   "check": "feet",
+   "status": "PASS",
+   "value": 0,
+   "unit": "cm foot above (+) or inside (-) the surface",
+   "frame": 201,
+   "bad_frames": 0,
+   "frames": 15,
+   "detail": "on platform_slab",
+   "mark": [
+    41,
+    407,
+    56,
+    420
+   ]
+  },
+  {
+   "who": "master",
+   "rest": "f216-239 move",
+   "check": "body_in_mesh",
+   "status": "PASS",
+   "value": 0,
+   "unit": "% of the body inside set geometry",
+   "frame": 216,
+   "bad_frames": 0,
+   "frames": 13,
+   "detail": "",
+   "mark": [
+    16,
+    164,
+    147,
+    419
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"delta": {"periods": 4356, "steal": 95326, "throttled": 78, "throttled_usec": 3337973, "ticks": 232237}, "scope": "system and cgroup, not single process", "steal_cpu_seconds": 953.26, "steal_fraction": 0.41046861611198904, "throttled_period_fraction": 0.01790633608815427}

@@ -1,0 +1,21 @@
+denied 1
+Interrupted: -2 {'0': 'bb955310d1798a4cf888951ae6a141e6e6574b627e23962fc377f5e283bb2484', '1': '4458910965a888b959be593204a4eb41ae6678d4b323018fee154ab616f207cc'}
+recovered 0
+recovered-check 0
+repaired 0
+repair-check 0
+reuse 0
+Validated interrupted, repaired and warm runs
+runs/turbo1080 51.40642202199979 0
+compare1080 0
+runs/lazy 25.316026942999997 0
+lazy-check 0
+tune 0
+bench-check-1798053539653900439-2 0
+bench-check-1798053518564855071-1 0
+Integration completed
+runs/preview 1312.8484662100004 0
+full-preview-check 0
+qa 1
+warm-preview 0
+Preview complete: /workspace/Lab/integration/runs/a566fd0c1c3d5ca143ecf5d055fc1a0950ffb7d243e2d9d894b088f003018f02

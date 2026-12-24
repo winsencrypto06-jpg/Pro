@@ -1,0 +1,8 @@
+Run: /workspace/Lab/integration/runs/bc42542c79d653330d180afc9ccd37dbd40af3b54cc12102916fdb572bdd1465
+1/6 frame 0 • 0.131 fps • ETA 38.1s
+2/6 frame 1 • 0.201 fps • ETA 19.9s
+3/6 frame 2 • 0.237 fps • ETA 12.7s
+4/6 frame 3 • 0.263 fps • ETA 7.6s
+5/6 frame 4 • 0.276 fps • ETA 3.6s
+6/6 frame 5 • 0.294 fps • ETA 0.0s
+{"total": 24.724715205999928, "setup_and_render": 24.097527855999942, "encode_verify": 0.6271873499999856, "workers": 1, "cache_hits": 0, "frames": 6, "sha256": "732c0b4d474cf2a1db36f923ebe9978bfd3157f95dda2ebc1e1f6b0ed46d3535"}

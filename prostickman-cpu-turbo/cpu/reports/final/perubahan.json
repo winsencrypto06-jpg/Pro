@@ -1,0 +1,151 @@
+{
+  "added": {
+    "LAPORAN-PENYELESAIAN.md": "67431d2c84887a1113912eb16776bcb9b926e0aae25a9b1793adfca4563d70a2",
+    "qcproof.py": "1868646b875984d498b7400afaf1e30470396ef425bdbd5c553d0e09f904a518",
+    "reports/final/after.log": "bb1597cbc19a3927548c93002fbc58ea512714d54e179c75a02486e30ee6e10a",
+    "reports/final/archive-control.json": "65aabe41ccbfa5ad49b7bf615693b6e191ba4f13e41db38b8bd461fc2ab7e5bd",
+    "reports/final/before.log": "60d453cf4b4e0eb44bef39ab5e919129835a4f690c5259a1f608a2b7fdb7bcd7",
+    "reports/final/captions.log": "fadb3ff839fcb332b1fbf203808d135e244ca5a96ed411a3d34e6112ea549f68",
+    "reports/final/frames.log": "7933b3d3fb9ec86d63890b188fadfee4e92145bb7f7a793ad8b71c2c27deaf57",
+    "reports/final/input.log": "679f6bb36b4d59621b1159e996773e7ef10be437941433c43d998777bdcb08f5",
+    "reports/final/integrity.json": "d08950fb6bba410b249c1b2940519f6d406a5e54cc173c86d740a89d2fed33fe",
+    "reports/final/lint.log": "7b1add3ed7210ee3c692f43c61980e985de612a36328a0e4f4ce0e8eb9d66c1a",
+    "reports/final/media.log": "27d21e3bfb6e54c83d20fee88b58844ff83d7edca424b94045374126ebcf4e3a",
+    "reports/final/native.log": "318ff9846e23dcae7f4afed77b5cebc7c5ed584ee02759070f9ce9d54a4434c3",
+    "reports/final/qc/loop.log": "4f3f8d4a081cd0afe15af25a25ba23a0768306059af21db650fa03040f719d6a",
+    "reports/final/qc/native/film_check.json": "ab911e4698d89a50a402cd00d1a82313ca1eede414bcbede5296b96b257b0b08",
+    "reports/final/qc/native/motion_raw.npz": "188d374ace0be022d29c30766d8a431c1bb3f6568daa923512116c30d0f6bd63",
+    "reports/final/qc/pixels/comparison.json": "a132e7780e6cd457c87df1a87d032b482c5ecb25fb6ebccc22b6f5006cd359e4",
+    "reports/final/qc/project/out/frame_checks.json": "f8ee2388023fc544d77d1a0370c78da3745daedecc622a8fec1d32cfddbfc7c6",
+    "reports/final/qc/results.json": "ec60c899119de8a92bd7e9d05108fb1f9a700bbb39bbc02fb47dc979c136062d",
+    "reports/final/qc/timed/film_check.json": "32d30197faebc475c4ca070985b68b1d9a78fef89c70c36771b005d62773936d",
+    "reports/final/qc/timed/timing.json": "c5d3d78ee9cfe2afc2c758e53557bc8a097059c62ba0b70edd2075918b89243b",
+    "reports/final/smoke.json": "4179b0b5ca88a21df9e018c48c608768f226d3cbd18f4e0f4e1d553428b93f1d",
+    "reports/final/timed.log": "db1b6f73eb540b038eae492c5c0f96953545dbd907dfa8aec9e2cbce5b1a7e91",
+    "reports/final/unit.log": "d56f2fc3dc569c2f25f97a0e996d740d90ab4feb9388f1a1f7544eb795b85b4c",
+    "reports/final/verify13.json": "ed8ace8bf716498f4f3442f902ab9571f99f10aefaf98b7f465398a8b84632b9",
+    "test_final.py": "fec3691d32fda8d1c8b502ac1a59a5468ff86027cff5f4a1624e0fd8ac9e41a9",
+    "tests/caption_probe.cjs": "34d7c206081e904ee09d73b42ea3033743961f71f9f2fb56343a03272c54b90f"
+  },
+  "baseline": "ProStickman-CPU-Turbo-V1.3-Publik.zip",
+  "baseline_sha256": "28beb3bf5e5d3046a7d0095a7029af24bbfc41cc8828de725953e8bb4298f44e",
+  "changed": {
+    "AUDIT_REPORT.md": {
+      "now": "9699c437b665a7f1ce13d0d0acb224ebf47ccc2e14424d1887f74173b8aa0de2",
+      "was": "a09371cc25230313e0cec5bec65713a0b078613e40e165da21e40325abdf4cbd"
+    },
+    "BENCHMARK_REPORT.md": {
+      "now": "ff938a6704fffc78444fae744c137fe649d6b7508dcbfc6705e86a45a6a567eb",
+      "was": "462ea97af335f7d2b278583c85b96477782262c8ae1b4b67e2b96e5b2aa1f5e3"
+    },
+    "CHANGELOG.md": {
+      "now": "267380e8cf738dca54ae967e8282d02c0175a17b5da6a01a50f5ecceb2db0196",
+      "was": "6fe32e36dc37f5568dfd85571976037a53d7aca1b17fa2cfdfdd6ba159c9eb02"
+    },
+    "DEPENDENCIES.md": {
+      "now": "ac425bd000bd701226663df86fe5da91e50766b8260936003798c2ae0cc7a6a8",
+      "was": "218e33128904ee3a7ab972e84237a62b76741139817fcad99f051d2545b0e3ee"
+    },
+    "FILES.md": {
+      "now": "a2bb9df5e8a44c58fd0e8873241975da3a6de9c48b211d5a31153eb25e53480a",
+      "was": "b6b05048eca05d11b064c69cd15784f33590a80b0bce9969cbafad4983ff455d"
+    },
+    "INSTALLATION_GUIDE.md": {
+      "now": "5cddfdf67ef4d8cdbabe34f93fb1f0d2fc5255f945051cb876546f4d88ca3432",
+      "was": "5cb06e51d6fd2f297db17969e38edf442b4f6860cecd6aa8ca9d974324def378"
+    },
+    "LAPORAN-LENGKAP.md": {
+      "now": "9022619b03f7411e154cd542e72304e182094e2f9b763fb466b29bbd3768f826",
+      "was": "01b634d991fba42cc26f96b7ffe0dfe50ae16efce4dad0f0eb897ebfe7df3b4f"
+    },
+    "MULAI-DI-SINI.md": {
+      "now": "10918bc284432ba7d28090b2fc8eb9063a20dc288b408a21a7f65222d8ca35dd",
+      "was": "ab7b413957884e455dfa532e2acc07ee702dd65510bc83191ad4604c48241cb0"
+    },
+    "QUALITY_REGRESSION_REPORT.md": {
+      "now": "471a4fb20ade40de3994251718059018dd3bc62bdeb947bf0565167ae573c240",
+      "was": "ce893358f0216ba2038330070e2a7300f1d32cc652cc24dfbf7469bf02392c9b"
+    },
+    "README.md": {
+      "now": "f8f759906087e9bcdd4cfd5d7e4c095b27a7b673c1811e3563df0814add0e241",
+      "was": "5efb6d88f331258558faec5576bfaa2ed1d3e41a4aa1be29502a6ce463ee0941"
+    },
+    "RECOVERY_GUIDE.md": {
+      "now": "d82ce144e02016f1a87ab494d5d3f19546282ceb670b4ad531e039bd1942e6d6",
+      "was": "79f744ecd1036fc53130d7262757255e6c699d83dbeb11756075db6354796e36"
+    },
+    "SKILL.md": {
+      "now": "56f4d48b55e8617586efce96560e9c9a8dba2e46bf56683e86f813b94ae088d3",
+      "was": "8e1dbd3a3d5cba2c88d2122671ea6a7a34f1976e60a9b9c0af1338cf106378f7"
+    },
+    "STATUS.md": {
+      "now": "d3d5da23dbb8decdba86e50d0476114c021db7250045db8b6e33c5b62a3ec481",
+      "was": "0539d5e1bf573d14a3783e3afa6d8506503b7f456dabef0b66a4df9b717da9c3"
+    },
+    "engine.py": {
+      "now": "ce991532c6f1d0b92981b22dcf6b04eda2f7f823c10e4b58020954f9db409621",
+      "was": "062f7b7b6effcdeac3a3f1654eb7d754e2a5e21c56791a7c650a7346501b6e59"
+    },
+    "gates.py": {
+      "now": "f05a941ddc1ce8dcc5021e4f7ebd5808f52b29c2691592d0f2a6b4f12853ac0e",
+      "was": "80ceb20c43581baa70110438edfab779357556470aed97455c42d296668e8525"
+    },
+    "install.py": {
+      "now": "0b8caf283c4c789cbf5428891c9de763c07442d3744dcb80ffc5942c1e28ef38",
+      "was": "176e120f6a4113d35d37217dd4729e4c1aa2fcfdd20949bf6ea47b571461d4d0"
+    },
+    "integrity.py": {
+      "now": "2d310b7066f808294f62d2b642e5b95d2c3af663ea19a319b63c3f3f430a7d86",
+      "was": "3446cf475eb78efa18365487b6e778fef0ec696dc9cb251cfcb696438e0edf88"
+    },
+    "motion60.py": {
+      "now": "ebd547d91c75a765dada7f9e9b196fa8ffdd22c06ac712a3e422dc1cb6c7763b",
+      "was": "777ed2ea44b9a0083954d35f9bb44f735b3e47a21cce9566d33d6a4b02ab7ba3"
+    },
+    "prefix.py": {
+      "now": "3b5a553c14a884c206d6d51798bf0a343105533bd0e436ae2c7780ffaaae4007",
+      "was": "3d5f9ba17f45fa241d15ab160837ec69224dc31ba96cf2bb1322dce59986ce72"
+    },
+    "regression.py": {
+      "now": "b6e1c8a45eaf72adf594c8c1fc4d6b8003886ffd13b251bfbd31153ff7d47128",
+      "was": "d1809b009c4f11f2fc8afcb5b2cf086b8b70e0dfc567706f05bdc1625f47e185"
+    },
+    "repair.py": {
+      "now": "5bb82354247a1c9ded9507fe130717df11563e9f5ac7708a3d56dfec34c1f162",
+      "was": "1900c966906328a938bfeb2cfad38d378540cfa7f3bc0476897a0ea5c7cd08d2"
+    },
+    "revise.py": {
+      "now": "ae92be24548f7896072f23567bd53ee6194796020443f37861a12d0084a0c3ac",
+      "was": "1509c0a594d0a9d73124d5bac2fba4b6610fa5a11eab8f77bf453ba318d63bde"
+    },
+    "store.py": {
+      "now": "420986813331d8ac37b35c9289a8aa740707d1a690b264562d0fb4c26d57a10e",
+      "was": "a03c9bc779eb5398b6896a38afdb280211b4fe124af1ed6cd8d8cb9c79242c96"
+    },
+    "test_preflight.py": {
+      "now": "9e3dff549d3f5a3e993c664ee8ab7845f00852e33e4e3a68c0e65a1c4e516fbf",
+      "was": "aa488bf4cf4bf989bec39887ac1ee62c2bb711a800dd44e80d1363223f56572f"
+    },
+    "test_turbo.py": {
+      "now": "68598a11922e0992f6ae70a7d7fa0040d2ed8c9882cb6b41e3ce72e81ef68a83",
+      "was": "ac1444ea7167e39134cd7ac17a37861335504be6c5145d9aad9f92491cf24d0b"
+    },
+    "turbo.py": {
+      "now": "4d2bb337e359f70f7e8cd3b884f2740ce3366f649067dce4629af12ca30ffecf",
+      "was": "d652800940574d2a259782a2e5e7319bd7b32d2d0b9ef54e7824ebd411b664df"
+    },
+    "voice.py": {
+      "now": "00046fdf36c019fadbfbbe217c726fda2a32fb33428eaca3030c4b56b427dd4a",
+      "was": "4701eea7cb4b34f2a504c27f5150318f7e1af9ad5cc61623848621d552dd0e3f"
+    },
+    "worker.cjs": {
+      "now": "ae5f6713c66afdfa1598060ec3ceb1e7550d44afee7a2b00b7a9a7ba0ee69def",
+      "was": "d045196b033be0bec00c155fab0194e2cd4aead4dfdfc036bc8f754399e04775"
+    }
+  },
+  "excluded": [
+    "SHA256SUMS",
+    "reports/final/perubahan.json"
+  ],
+  "removed": []
+}

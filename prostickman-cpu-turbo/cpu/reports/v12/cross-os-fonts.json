@@ -1,0 +1,70 @@
+[
+  {
+    "frame": 0,
+    "different": 0,
+    "mae": 0.0,
+    "maximum": 0,
+    "box": null,
+    "by_band": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "frame": 1,
+    "different": 0,
+    "mae": 0.0,
+    "maximum": 0,
+    "box": null,
+    "by_band": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "frame": 2,
+    "different": 0,
+    "mae": 0.0,
+    "maximum": 0,
+    "box": null,
+    "by_band": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "frame": 3,
+    "different": 0,
+    "mae": 0.0,
+    "maximum": 0,
+    "box": null,
+    "by_band": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

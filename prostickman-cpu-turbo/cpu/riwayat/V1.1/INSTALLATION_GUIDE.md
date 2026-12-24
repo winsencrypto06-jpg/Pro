@@ -1,0 +1,34 @@
+# Pemasangan pribadi
+
+Sediakan paket prostickman.zip asli. Jangan menerbitkan folder hasil ekstraksi, cache, arsip atau proyek. Lihat LICENSE.txt dan AUDIT_REPORT.md. Siapkan Python 3.12, Node 24, FFmpeg dengan libx264 dan ffprobe di PATH. Linux membutuhkan fontconfig dan dependensi Chromium. Buka terminal di direktori yang memuat turbo.py.
+
+```sh
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python turbo.py inspect /path/to/prostickman.zip --out inventory-local.json
+python install.py /path/to/prostickman.zip ../private-lab
+cd ../private-lab/dev/templates/threejs_film
+npm ci
+npx --no-install playwright install chromium --only-shell
+```
+
+Kembali ke direktori turbo.py. Pemasang menolak destinasi lama serta hash, ukuran, CRC, path dan jumlah yang keliru. Ia membuat backup dan reference untuk verifikasi, serta dev untuk eksekusi. Hanya dev memerlukan node_modules. Jika menggunakan PLAYWRIGHT_BROWSERS_PATH, tetapkan lokasi yang sama untuk instalasi dan setiap eksekusi.
+
+```sh
+python turbo.py selftest
+python turbo.py profile --root ../private-lab/dev --film ../private-lab/dev/templates/film_example/film.json --width 540 --frames 2 --work ../private-lab/work
+```
+
+Perintah profil menguji browser pin sebenarnya. Untuk probe tambahan, gunakan Node Playwright yang dapat di-resolve dari direktori add-on (misalnya NODE_PATH ke node_modules kit) dan Chromium sistem lengkap.
+```sh
+NODE_PATH="$(cd ../private-lab/dev/templates/threejs_film/node_modules && pwd)" python turbo.py doctor --chromium /usr/bin/chromium --out local-doctor.json
+```
+
+Doctor memakai halaman lokal kosong dengan izin software WebGL untuk warna sintetis. Jangan gunakan flag probe untuk browsing umum. Probe ini tidak mengubah argumen browser renderer.
+
+Di Windows gunakan .venv\\Scripts\\Activate.ps1, jalur asli setempat dan npm.cmd/npx.cmd jika dibutuhkan. Hormati kode keluar. Uji kesetaraan ulang pada setiap platform. Jika package manager, driver, atau browser gagal, jangan mematikan TLS maupun mengganti pin di dalam kit. Gunakan hanya komputer dan proyek yang tepercaya. Add-on memverifikasi paket dan membatasi permintaan halaman render ke lokal, tetapi tidak memberikan sandbox untuk kode asing.
+
+## Pembaruan V1.1
+
+Untuk memasang driver CPU pilihan dan melakukan perbandingan dengan acuan, lihat [OPERASI.md](OPERASI.md). Pemasang driver membuat salinan browser terpisah, memeriksa hash dan menolak destinasi yang sudah ada. Linux x86-64 saja untuk biner ini. Platform lain tetap memakai Playwright bawaan. Gunakan lingkungan lokal khusus untuk kode dan aset tepercaya. Matikan akses jaringan saat menjalankan proyek. Ketergantungan lama disediakan untuk reproduksi acuan. Jangan mengaktifkannya sebagai browser sistem.

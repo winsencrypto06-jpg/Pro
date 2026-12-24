@@ -1,0 +1,2 @@
+Run: /workspace/Lab/v11/restored/runs/9eea0faba95acad74ce073f10a86fc6213e899dde3eade97a7d867bca0381808
+{"total": 5.474258887999895, "workers": 0, "cache_hits": 480, "frames": 480, "sha256": "06e47d2084b16d202c987913cba11dc94e1bbd4f637ae588ea08bc506166404f", "encode_verify": 0}

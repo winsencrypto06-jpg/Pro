@@ -1,0 +1,14 @@
+{"kind": "launch", "ms": 751.563681, "worker": "worker-1798053539668767977-0.log"}
+{"kind": "launch", "ms": 1058.385523, "worker": "worker-1798053539676442364-1.log"}
+{"kind": "browser", "ms": 1240.515324, "worker": "worker-1798053539668767977-0.log"}
+{"kind": "scene", "ms": 1633.283063, "worker": "worker-1798053539668767977-0.log"}
+{"kind": "browser", "ms": 1818.279798, "worker": "worker-1798053539676442364-1.log"}
+{"kind": "scene", "ms": 2210.6832109999996, "worker": "worker-1798053539676442364-1.log"}
+{"kind": "ready", "ms": 2639.133408, "glInfo": {"vendor": "Google Inc. (Google)", "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)", "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)", "maxTex": 8192, "maxSamples": 4, "aa": true}, "info": {"frames": 460, "fps": 30, "W": 540, "H": 960, "cast": ["master", "kid", "lady"], "places": ["platform"]}, "browser": "131.0.6778.33", "cache": "/workspace/Lab/integration/bench/1798053539653900439-2/tmpjvf11g5n/0/puppets", "worker": "worker-1798053539668767977-0.log"}
+{"kind": "ready", "ms": 3035.966926, "glInfo": {"vendor": "Google Inc. (Google)", "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)", "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)", "maxTex": 8192, "maxSamples": 4, "aa": true}, "info": {"frames": 460, "fps": 30, "W": 540, "H": 960, "cast": ["master", "kid", "lady"], "places": ["platform"]}, "browser": "131.0.6778.33", "cache": "/workspace/Lab/integration/bench/1798053539653900439-2/tmpjvf11g5n/1/puppets", "worker": "worker-1798053539676442364-1.log"}
+{"kind": "frame", "ms": 11331.784549, "g": 0, "f": 0, "draw": 1180.652584, "capture": 7510.809729999999, "write": 1.0824009999996633, "worker": "worker-1798053539668767977-0.log"}
+{"kind": "frame", "ms": 13711.531337, "g": 3, "f": 1.5, "draw": 1498.2619100000002, "capture": 9176.061975999999, "write": 1.0767830000004324, "worker": "worker-1798053539676442364-1.log"}
+{"kind": "frame", "ms": 17033.768659, "g": 1, "f": 0.5, "draw": 254.3115999999991, "capture": 5446.5132079999985, "write": 1.053780000002007, "worker": "worker-1798053539668767977-0.log"}
+{"kind": "frame", "ms": 18325.753357, "g": 4, "f": 2, "draw": 465.0620170000002, "capture": 4148.195744000001, "write": 0.8753360000009707, "worker": "worker-1798053539676442364-1.log"}
+{"kind": "frame", "ms": 21930.1814, "g": 2, "f": 1, "draw": 252.8615499999978, "capture": 4618.968749000003, "write": 24.494638000000123, "worker": "worker-1798053539668767977-0.log"}
+{"kind": "frame", "ms": 22620.942589, "g": 5, "f": 2.5, "draw": 136.1239510000014, "capture": 4156.688038, "write": 2.3032099999982165, "worker": "worker-1798053539676442364-1.log"}

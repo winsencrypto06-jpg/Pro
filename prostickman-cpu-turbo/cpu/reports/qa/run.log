@@ -1,0 +1,23 @@
+Run: /workspace/Lab/integration/runs/a566fd0c1c3d5ca143ecf5d055fc1a0950ffb7d243e2d9d894b088f003018f02
+{
+  "video": "06e47d2084b16d202c987913cba11dc94e1bbd4f637ae588ea08bc506166404f",
+  "metadata": {
+    "codec_name": "h264",
+    "width": 540,
+    "height": 960,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "60/1",
+    "time_base": "1/15360",
+    "duration_ts": 122880
+  },
+  "pixels": true,
+  "same_bitstream": true,
+  "visibility": 0,
+  "frames": 1,
+  "native": 1,
+  "loop": 1,
+  "rick_measure": 0,
+  "rick_compare": 0,
+  "automatic": false,
+  "manual_review_required": true
+}

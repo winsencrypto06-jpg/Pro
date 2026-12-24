@@ -1,0 +1,12 @@
+47/56 frame 46 • 0.064 fps • ETA 141.3s
+48/56 frame 47 • 0.113 fps • ETA 70.6s
+49/56 frame 48 • 0.155 fps • ETA 45.2s
+50/56 frame 49 • 0.192 fps • ETA 31.3s
+51/56 frame 50 • 0.218 fps • ETA 22.9s
+52/56 frame 51 • 0.245 fps • ETA 16.3s
+53/56 frame 52 • 0.265 fps • ETA 11.3s
+54/56 frame 53 • 0.286 fps • ETA 7.0s
+55/56 frame 54 • 0.301 fps • ETA 3.3s
+56/56 frame 55 • 0.317 fps • ETA 0.0s
+Run: /workspace/Lab/v12/work-select1/edits/a0391d42d68a201a23356bf7e380b78451092bc6df08abaf3fada66ade168478-1798089413734052302
+{"frames": 56, "hits": 46, "captured": 10, "guards": [46, 47], "render_and_encode": 42.12542057099927, "video": "2fdb84fc33e120e22206ccb3b2e9964a0fc43e2c85167d01c3fe48984c662a87", "verified_against_original": true, "preview_only": true, "production_eligible": false, "exact": 56, "changed_pixels": 0, "total": 44.91825939699629}

@@ -1,0 +1,77 @@
+hd60 stock steal and throttled periods % 58.64 78.17
+hd60 turbo steal and throttled periods % 41.23 3.03
+hd60 sum capture (s) 383.68
+hd60 full-decode OK 60 1080 2.062189 capt median 6059.323501999985 seed 8371 runtime b39bb99bfc191fa61d319f862ef2ebfff19c1e66abc16e2d74360169c08b0071
+repeat same prefix as hd60 60 60
+repeat stock steal and throttled periods % 58.44 77.37
+repeat turbo steal and throttled periods % 41.05 1.79
+repeat sum capture (s) 398.55
+repeat full-decode OK 60 1080 2.002882 capt median 6511.187231999997 seed 8371 runtime b39bb99bfc191fa61d319f862ef2ebfff19c1e66abc16e2d74360169c08b0071
+hd same prefix as hd60 12 12
+hd sum capture (s) 84.54
+hd full-decode OK 12 1080 1.794555 capt median 6359.80429 seed 8371 runtime b39bb99bfc191fa61d319f862ef2ebfff19c1e66abc16e2d74360169c08b0071
+sixty same prefix as eight 60 60
+sixty sum capture (s) 120.97
+sixty full-decode OK 60 540 1.726648 capt median 1807.180760999996 seed 8371 runtime b39bb99bfc191fa61d319f862ef2ebfff19c1e66abc16e2d74360169c08b0071
+eight sum capture (s) 914.07
+eight full-decode OK 480 540 1.333386 capt median 1862.9839660000289 seed 8371 runtime b39bb99bfc191fa61d319f862ef2ebfff19c1e66abc16e2d74360169c08b0071
+wall 1730.7550577129987 851.8070541740021 2.031862790090783 50.78407829126492
+cpu 5991.630000000001 2107.74 2.8426798371715685 64.8219265875897
+unique v13 4
+results [
+  [
+    "hd60",
+    60,
+    1080,
+    "be41ce4f63db020551f7978150d73e7c20333c32e47188d0679f72a21123e947",
+    [
+      858.3665084849999,
+      416.2404834699996
+    ],
+    2.0621889089912764
+  ],
+  [
+    "repeat",
+    60,
+    1080,
+    "be41ce4f63db020551f7978150d73e7c20333c32e47188d0679f72a21123e947",
+    [
+      872.3885492279987,
+      435.5665707040025
+    ],
+    2.002882240980901
+  ],
+  [
+    "hd",
+    12,
+    1080,
+    "fe51e08b79a95159055e3f726a1bce2d921445990eac53c9b366e0940a4ef093",
+    [
+      180.64950001399984,
+      100.6653436849997
+    ],
+    1.7945550414975509
+  ],
+  [
+    "sixty",
+    60,
+    540,
+    "7a00b46ab5cba5d8e02b23d368d31f8509e6a1b40b6dc99b6e622150c4a3170e",
+    [
+      237.53791337599978,
+      137.57173900099997
+    ],
+    1.7266476029228153
+  ],
+  [
+    "eight",
+    480,
+    540,
+    "06e47d2084b16d202c987913cba11dc94e1bbd4f637ae588ea08bc506166404f",
+    [
+      1305.08284487,
+      978.7732492720002
+    ],
+    1.3333863035597928
+  ]
+]

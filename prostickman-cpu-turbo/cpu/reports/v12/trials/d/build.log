@@ -1,0 +1,10 @@
+ninja: Entering directory `build'
+[1/9] Building CXX object third_party/marl/CMakeFiles/marl.dir/src/scheduler.cpp.o
+[2/9] Linking CXX static library third_party/marl/libmarl.a
+[3/9] Building CXX object src/System/CMakeFiles/vk_system.dir/SwiftConfig.cpp.o
+[4/9] Linking CXX static library src/System/libvk_system.a
+[5/9] Building CXX object src/Reactor/CMakeFiles/ReactorLLVM.dir/LLVMReactor.cpp.o
+[6/9] Linking CXX static library src/Reactor/libReactorLLVM.a
+[7/9] Building CXX object src/Pipeline/CMakeFiles/vk_pipeline.dir/SamplerCore.cpp.o
+[8/9] Linking CXX static library src/Pipeline/libvk_pipeline.a
+[9/9] Linking CXX shared library libvk_swiftshader.so

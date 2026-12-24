@@ -1,0 +1,4 @@
+ninja: Entering directory `build'
+[1/3] Building CXX object src/System/CMakeFiles/vk_system.dir/SwiftConfig.cpp.o
+[2/3] Linking CXX static library src/System/libvk_system.a
+[3/3] Linking CXX shared library libvk_swiftshader.so

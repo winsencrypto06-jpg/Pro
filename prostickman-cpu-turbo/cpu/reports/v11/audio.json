@@ -1,0 +1,98 @@
+[
+  {
+    "source": {
+      "channels": 1,
+      "hz": 48000,
+      "duration": 2.95,
+      "start": 0.0,
+      "codec": "pcm_s16le",
+      "sha256": "438a324c95be103b48e9b787ecf2a9f54f2760cbde839428766730a81c0eca6d"
+    },
+    "output": {
+      "channels": 1,
+      "hz": 48000,
+      "duration": 2.986,
+      "start": 0.0,
+      "codec": "aac",
+      "sha256": "83ef150271c0e78a607ff63ee5357a75f345806678b0d8418f44faff99528634"
+    },
+    "windows": [
+      {
+        "channel": 0,
+        "sample": 0,
+        "lag": 0,
+        "similarity": 0.9999997400898994
+      },
+      {
+        "channel": 0,
+        "sample": 48000,
+        "lag": 0,
+        "similarity": 0.9999997230860771
+      },
+      {
+        "channel": 0,
+        "sample": 96000,
+        "lag": 0,
+        "similarity": 0.9999997428286653
+      }
+    ],
+    "max_lag_samples": 0
+  },
+  {
+    "source": {
+      "channels": 2,
+      "hz": 48000,
+      "duration": 2.95,
+      "start": 0.0,
+      "codec": "pcm_s16le",
+      "sha256": "3bda06d3157533dc449a905ec1267943cbc8017ca67c495d68915de34cfb65e4"
+    },
+    "output": {
+      "channels": 2,
+      "hz": 48000,
+      "duration": 2.986,
+      "start": 0.0,
+      "codec": "aac",
+      "sha256": "d5103ffd303a10ee999c90467f36015cb635bd126980b27055ee241176240585"
+    },
+    "windows": [
+      {
+        "channel": 0,
+        "sample": 0,
+        "lag": 0,
+        "similarity": 0.9999997305782329
+      },
+      {
+        "channel": 0,
+        "sample": 48000,
+        "lag": 0,
+        "similarity": 0.9999996115404539
+      },
+      {
+        "channel": 0,
+        "sample": 96000,
+        "lag": 0,
+        "similarity": 0.9999997416725833
+      },
+      {
+        "channel": 1,
+        "sample": 0,
+        "lag": 0,
+        "similarity": 0.9999974009452156
+      },
+      {
+        "channel": 1,
+        "sample": 48000,
+        "lag": 0,
+        "similarity": 0.9999917918842058
+      },
+      {
+        "channel": 1,
+        "sample": 96000,
+        "lag": 0,
+        "similarity": 0.9999994633035368
+      }
+    ],
+    "max_lag_samples": 0
+  }
+]

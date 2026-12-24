@@ -1,0 +1,14 @@
+Run: /workspace/Lab/v13/hd/pair-1/turbo/fresh/runs/841cbdde6273710a54a4585d30fafe2b36068158ceefe3b8779b9e385146ca1b
+1/12 frame 0 • 0.044 fps • ETA 247.4s
+2/12 frame 1 • 0.070 fps • ETA 142.3s
+3/12 frame 2 • 0.086 fps • ETA 104.7s
+4/12 frame 3 • 0.097 fps • ETA 82.7s
+5/12 frame 4 • 0.104 fps • ETA 67.5s
+6/12 frame 5 • 0.111 fps • ETA 53.8s
+7/12 frame 6 • 0.117 fps • ETA 42.8s
+8/12 frame 7 • 0.122 fps • ETA 32.9s
+9/12 frame 8 • 0.124 fps • ETA 24.2s
+10/12 frame 9 • 0.127 fps • ETA 15.8s
+11/12 frame 10 • 0.129 fps • ETA 7.8s
+12/12 frame 11 • 0.130 fps • ETA 0.0s
+{"total": 100.02690289600014, "setup_and_render": 97.14743715900022, "encode_verify": 2.8794657369999186, "workers": 1, "cache_hits": 0, "frames": 12, "sha256": "fe51e08b79a95159055e3f726a1bce2d921445990eac53c9b366e0940a4ef093"}

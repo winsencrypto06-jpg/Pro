@@ -1,0 +1,24 @@
+test_conflicts (test_preflight.ArchiveTests.test_conflicts) ... ok
+test_count (test_preflight.ArchiveTests.test_count) ... ok
+test_crc (test_preflight.ArchiveTests.test_crc) ... ok
+test_inventory (test_preflight.ArchiveTests.test_inventory) ... ok
+test_link (test_preflight.ArchiveTests.test_link) ... ok
+test_mismatch_before_parsing (test_preflight.ArchiveTests.test_mismatch_before_parsing) ... ok
+test_no_overwrite (test_preflight.ArchiveTests.test_no_overwrite) ... ok
+test_unsafe_names (test_preflight.ArchiveTests.test_unsafe_names) ... ok
+test_quota (test_preflight.QuotaTests.test_quota) ... ok
+test_atomic_failure_keeps_old_manifest (test_turbo.TurboTests.test_atomic_failure_keeps_old_manifest) ... ok
+test_cache_invalidation (test_turbo.TurboTests.test_cache_invalidation) ... ok
+test_integrity (test_turbo.TurboTests.test_integrity) ... ok
+test_local_revision (test_turbo.TurboTests.test_local_revision) ... ok
+test_lock_released_on_exception (test_turbo.TurboTests.test_lock_released_on_exception) ... ok
+test_memory_budget (test_turbo.TurboTests.test_memory_budget) ... ok
+test_pixels_and_timing (test_turbo.TurboTests.test_pixels_and_timing) ... ok
+test_production_locked (test_turbo.TurboTests.test_production_locked) ... ok
+test_scheduler (test_turbo.TurboTests.test_scheduler) ... ok
+test_timebase (test_turbo.TurboTests.test_timebase) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.608s
+
+OK

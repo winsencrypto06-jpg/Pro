@@ -1,0 +1,40 @@
+{
+  "interrupt_code": -2,
+  "frames_before_stop": 2,
+  "resumed": {
+    "total": 21.507671219002077,
+    "setup_and_render": 20.98410897100257,
+    "encode_verify": 0.5235622479995072,
+    "workers": 1,
+    "cache_hits": 2,
+    "frames": 6,
+    "sha256": "732c0b4d474cf2a1db36f923ebe9978bfd3157f95dda2ebc1e1f6b0ed46d3535"
+  },
+  "repaired": {
+    "total": 17.523047706999932,
+    "setup_and_render": 16.969325016001676,
+    "encode_verify": 0.5537226909982564,
+    "workers": 1,
+    "cache_hits": 5,
+    "frames": 6,
+    "sha256": "732c0b4d474cf2a1db36f923ebe9978bfd3157f95dda2ebc1e1f6b0ed46d3535"
+  },
+  "cached": {
+    "total": 3.1432333490010933,
+    "workers": 0,
+    "cache_hits": 6,
+    "frames": 6,
+    "sha256": "732c0b4d474cf2a1db36f923ebe9978bfd3157f95dda2ebc1e1f6b0ed46d3535",
+    "encode_verify": 0
+  },
+  "forced": {
+    "total": 16.479712260002998,
+    "setup_and_render": 15.718044922003173,
+    "encode_verify": 0.7616673379998247,
+    "workers": 1,
+    "cache_hits": 5,
+    "frames": 6,
+    "sha256": "732c0b4d474cf2a1db36f923ebe9978bfd3157f95dda2ebc1e1f6b0ed46d3535"
+  },
+  "reference_video": "732c0b4d474cf2a1db36f923ebe9978bfd3157f95dda2ebc1e1f6b0ed46d3535"
+}

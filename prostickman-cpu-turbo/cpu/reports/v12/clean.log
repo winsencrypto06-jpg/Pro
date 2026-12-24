@@ -1,0 +1,5 @@
+/workspace/Lab/v12/clean/stock/baseline 69.75408481899649 0
+{"reference": "/workspace/Lab/v12/clean/stock/baseline", "visual": "a1e20c5a7e70e9f1d0f21bc806fc16568b58de98a56975a292bd772757b02446"}
+/workspace/Lab/v12/clean/turbo/baseline 51.49626304000412 0
+{"reference": "/workspace/Lab/v12/clean/turbo/baseline", "visual": "a1e20c5a7e70e9f1d0f21bc806fc16568b58de98a56975a292bd772757b02446"}
+{"start": 302, "end_inclusive": 325, "frames": 24, "verified_pixels": 24, "mp4_equal": true, "seconds": [69.75408481899649, 51.49626304000412], "ratio": 1.3545465379654644, "passed": true, "isolated": true, "production_eligible": false}

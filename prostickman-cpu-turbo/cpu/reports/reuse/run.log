@@ -1,0 +1,2 @@
+Run: /workspace/Lab/integration/runs/8a20ab024a4f3d455a7ddd9abc64de3382fdaf7c6c352e6ab834d423717a7fca
+{"total": 2.8451758310002333, "workers": 0, "cache_hits": 6, "frames": 6, "sha256": "732c0b4d474cf2a1db36f923ebe9978bfd3157f95dda2ebc1e1f6b0ed46d3535", "encode_verify": 0}

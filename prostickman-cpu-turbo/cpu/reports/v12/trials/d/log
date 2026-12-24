@@ -1,0 +1,14 @@
+Run: /workspace/Lab/v12/work-d/runs/c264ceae03f39e6a05d054d09b9400607e0673f132dd64b49a8b500bc02730ea
+1/12 frame 0 • 0.065 fps • ETA 169.3s
+2/12 frame 1 • 0.117 fps • ETA 85.6s
+3/12 frame 2 • 0.152 fps • ETA 59.2s
+4/12 frame 3 • 0.188 fps • ETA 42.6s
+5/12 frame 4 • 0.219 fps • ETA 32.0s
+6/12 frame 5 • 0.245 fps • ETA 24.4s
+7/12 frame 6 • 0.268 fps • ETA 18.7s
+8/12 frame 7 • 0.291 fps • ETA 13.7s
+9/12 frame 8 • 0.311 fps • ETA 9.7s
+10/12 frame 9 • 0.328 fps • ETA 6.1s
+11/12 frame 10 • 0.344 fps • ETA 2.9s
+12/12 frame 11 • 0.359 fps • ETA 0.0s
+{"total": 39.816885920998175, "setup_and_render": 38.85970753699803, "encode_verify": 0.9571783840001444, "workers": 1, "cache_hits": 0, "frames": 12, "sha256": "0dfe1a1fe077fa52e38fe53bd884703b3a9e3a808d6cd29a3259a5fc77472b40"}

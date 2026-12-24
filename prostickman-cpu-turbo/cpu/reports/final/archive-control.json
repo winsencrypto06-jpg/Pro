@@ -1,0 +1,22 @@
+{
+  "all_subframes_match": true,
+  "archive": "V1.3",
+  "archived_events_sha256": "630571110c8e9856073b37444e364e819f59eb07467a08f4cc2d78e35f466410",
+  "archived_observations": 480,
+  "automatic": false,
+  "changed_pixels": 0,
+  "checkpoint": "f8466acd3918785d2def0716a6c8e1cf05b641669e949d45b27c5cbd94d4c8ae",
+  "editorial_passed": false,
+  "exact": 480,
+  "missing_manifest_timeline": "V1.3",
+  "rerendered_frames": 0,
+  "step": 0.5,
+  "valid_reports": {
+    "framing": true,
+    "native": true,
+    "plan": true,
+    "rick": true,
+    "timed": true
+  },
+  "video": "06e47d2084b16d202c987913cba11dc94e1bbd4f637ae588ea08bc506166404f"
+}

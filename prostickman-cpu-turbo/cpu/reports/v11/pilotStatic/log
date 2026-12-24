@@ -1,0 +1,8 @@
+Run: /workspace/Lab/v11/pilot/runs/fbbe76c0f254fa94a2cbbd0013a6205924cc6693d7af64af70e324010864addf
+1/6 frame 0 • 0.059 fps • ETA 84.1s
+2/6 frame 1 • 0.106 fps • ETA 37.6s
+3/6 frame 2 • 0.146 fps • ETA 20.6s
+4/6 frame 3 • 0.179 fps • ETA 11.1s
+5/6 frame 4 • 0.206 fps • ETA 4.9s
+6/6 frame 5 • 0.233 fps • ETA 0.0s
+{"total": 30.373425774996576, "setup_and_render": 29.585448580997763, "encode_verify": 0.7879771939988132, "workers": 1, "cache_hits": 0, "frames": 6, "sha256": "732c0b4d474cf2a1db36f923ebe9978bfd3157f95dda2ebc1e1f6b0ed46d3535"}

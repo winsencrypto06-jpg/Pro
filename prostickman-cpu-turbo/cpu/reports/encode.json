@@ -1,0 +1,26 @@
+[
+  {
+    "mode": "files",
+    "threads": 0,
+    "seconds": 0.3929798280005343,
+    "count": 6,
+    "video": "732c0b4d474cf2a1db36f923ebe9978bfd3157f95dda2ebc1e1f6b0ed46d3535",
+    "decoded": "33ab400a2074d90767e0782694a470fc5ced2eb4760d391ff53dc975b4dd3178"
+  },
+  {
+    "mode": "pipe",
+    "threads": 0,
+    "seconds": 0.4543677060000846,
+    "count": 6,
+    "video": "732c0b4d474cf2a1db36f923ebe9978bfd3157f95dda2ebc1e1f6b0ed46d3535",
+    "decoded": "33ab400a2074d90767e0782694a470fc5ced2eb4760d391ff53dc975b4dd3178"
+  },
+  {
+    "mode": "files",
+    "threads": 2,
+    "seconds": 0.5211528269992414,
+    "count": 6,
+    "video": "95ced96e6bcc3d40a708893a5b6475ee6c11443f7ff93748ab23e6000c57f779",
+    "decoded": "33ab400a2074d90767e0782694a470fc5ced2eb4760d391ff53dc975b4dd3178"
+  }
+]

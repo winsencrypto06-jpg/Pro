@@ -1,0 +1,51 @@
+test_damaged_png_cannot_publish_partial_run (test_prefix.PrefixTests.test_damaged_png_cannot_publish_partial_run) ... ok
+test_extend_leaves_only_tail_pending_and_never_replaces (test_prefix.PrefixTests.test_extend_leaves_only_tail_pending_and_never_replaces) ... ok
+test_missing_index_or_bad_caption (test_prefix.PrefixTests.test_missing_index_or_bad_caption) ... ok
+test_no_production_or_wrong_key (test_prefix.PrefixTests.test_no_production_or_wrong_key) ... ok
+test_shorten_does_not_share_writable_files_or_transfer_approval (test_prefix.PrefixTests.test_shorten_does_not_share_writable_files_or_transfer_approval) ... ok
+test_symlinks_rejected (test_prefix.PrefixTests.test_symlinks_rejected) ... ok
+test_conflicts (test_preflight.ArchiveTests.test_conflicts) ... ok
+test_count (test_preflight.ArchiveTests.test_count) ... ok
+test_crc (test_preflight.ArchiveTests.test_crc) ... ok
+test_inventory (test_preflight.ArchiveTests.test_inventory) ... ok
+test_link (test_preflight.ArchiveTests.test_link) ... ok
+test_mismatch_before_parsing (test_preflight.ArchiveTests.test_mismatch_before_parsing) ... ok
+test_no_overwrite (test_preflight.ArchiveTests.test_no_overwrite) ... ok
+test_unsafe_names (test_preflight.ArchiveTests.test_unsafe_names) ... ok
+test_quota (test_preflight.QuotaTests.test_quota) ... ok
+test_both_guards_and_captions_required (test_preview12.ClipTests.test_both_guards_and_captions_required) ... ok
+test_camera_timebase (test_preview12.ClipTests.test_camera_timebase) ... ok
+test_corrupt_input_aborts_before_publication (test_preview12.ClipTests.test_corrupt_input_aborts_before_publication) ... ok
+test_no_full_timeline (test_preview12.ClipTests.test_no_full_timeline) ... ok
+test_offset_cannot_approve_full_preview (test_preview12.ClipTests.test_offset_cannot_approve_full_preview) ... ok
+test_prefix_has_no_gate_or_video (test_preview12.ClipTests.test_prefix_has_no_gate_or_video) ... ok
+test_revise_refuses_oversized_and_partial_sources (test_preview12.ClipTests.test_revise_refuses_oversized_and_partial_sources) ... ok
+test_asset_revision (test_quality.AdditionalTests.test_asset_revision) ... ok
+test_audio_only (test_quality.AdditionalTests.test_audio_only) ... ok
+test_audio_overrun (test_quality.AdditionalTests.test_audio_overrun) ... ok
+test_bake_missing_map (test_quality.AdditionalTests.test_bake_missing_map) ... ok
+test_captions (test_quality.AdditionalTests.test_captions) ... ok
+test_duplicate_id_rejected (test_quality.AdditionalTests.test_duplicate_id_rejected) ... ok
+test_report_process_is_not_a_pass (test_quality.AdditionalTests.test_report_process_is_not_a_pass) ... ok
+test_safe_portability (test_quality.AdditionalTests.test_safe_portability) ... ok
+test_camera_cannot_target_source_or_existing_folder (test_repair.RecoveryTest.test_camera_cannot_target_source_or_existing_folder) ... ok
+test_isolated_restore_cannot_be_published_if_mismatch (test_repair.RecoveryTest.test_isolated_restore_cannot_be_published_if_mismatch) ... ok
+test_match_enforced (test_repair.RecoveryTest.test_match_enforced) ... ok
+test_no_full_recovery (test_repair.RecoveryTest.test_no_full_recovery) ... ok
+test_no_overwrite (test_repair.RecoveryTest.test_no_overwrite) ... ok
+test_reject_missing_records (test_repair.RecoveryTest.test_reject_missing_records) ... ok
+test_atomic_failure_keeps_old_manifest (test_turbo.TurboTests.test_atomic_failure_keeps_old_manifest) ... ok
+test_cache_invalidation (test_turbo.TurboTests.test_cache_invalidation) ... ok
+test_integrity (test_turbo.TurboTests.test_integrity) ... ok
+test_local_revision (test_turbo.TurboTests.test_local_revision) ... ok
+test_lock_released_on_exception (test_turbo.TurboTests.test_lock_released_on_exception) ... ok
+test_memory_budget (test_turbo.TurboTests.test_memory_budget) ... ok
+test_pixels_and_timing (test_turbo.TurboTests.test_pixels_and_timing) ... ok
+test_production_locked (test_turbo.TurboTests.test_production_locked) ... ok
+test_scheduler (test_turbo.TurboTests.test_scheduler) ... ok
+test_timebase (test_turbo.TurboTests.test_timebase) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 1.561s
+
+OK

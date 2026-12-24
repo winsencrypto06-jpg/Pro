@@ -1,0 +1,5 @@
+texture 8, channels 8388608, different 0
+difference 3 6 10 -nan nan
+difference 3 8 9 -nan nan
+difference 3 9 10 -nan nan
+texture 16, channels 8388608, different 28696

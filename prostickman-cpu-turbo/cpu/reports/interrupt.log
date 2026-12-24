@@ -1,0 +1,20 @@
+Run: /workspace/Lab/integration/runs/8a20ab024a4f3d455a7ddd9abc64de3382fdaf7c6c352e6ab834d423717a7fca
+1/6 frame 0 • 0.105 fps • ETA 47.4s
+2/6 frame 1 • 0.161 fps • ETA 24.8s
+Traceback (most recent call last):
+  File "/workspace/Lab/Turbo/turbo.py", line 392, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/workspace/Lab/Turbo/turbo.py", line 387, in main
+    return command(args)
+           ^^^^^^^^^^^^^
+  File "/workspace/Lab/Turbo/turbo.py", line 242, in command
+    execute(
+  File "/workspace/Lab/Turbo/turbo.py", line 287, in execute
+    state, hits = engine.render_frames(
+                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/Lab/Turbo/engine.py", line 242, in render_frames
+    run_group(root, ep, folder, state, count, independent, timeout, cache)
+  File "/workspace/Lab/Turbo/engine.py", line 214, in run_group
+    time.sleep(0.2)
+KeyboardInterrupt

@@ -1,0 +1,52 @@
+Run: /workspace/Lab/v11/work/runs/559431d857d55bba3670e600e20663cdcc05c06c801a1cff062e257165d1bef1
+{
+  "video": "8f19272dcb348fee57c440691ad156f154e6e4773a4eeec8ebb24d4a52a3d937",
+  "metadata": {
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "60/1",
+    "time_base": "1/15360",
+    "duration_ts": 122880
+  },
+  "captions": {
+    "passed": true,
+    "frames": 480,
+    "painted": 480,
+    "mismatch": []
+  },
+  "plan_failures": [],
+  "baseline": true,
+  "input_sha256": "408ac8aa1e82ff5972ab4e876b42f682d5d0337099e29bfba229823fc5b2a55a",
+  "pixels": true,
+  "same_bitstream": true,
+  "visibility": 0,
+  "frames": 1,
+  "native": 1,
+  "loop": 1,
+  "rick_measure": 0,
+  "rick_compare": 0,
+  "rick": {
+    "passed": false,
+    "checks": 18,
+    "within": 13,
+    "outside": [
+      "Camera speed (median per shot)",
+      "Colourfulness",
+      "Fine detail (edge density)",
+      "Sharpness (Laplacian variance)",
+      "Light change inside a shot (luma IQR)"
+    ],
+    "patterns": 8,
+    "held": 6,
+    "failed": [
+      "P027",
+      "P142"
+    ]
+  },
+  "voice_present": false,
+  "visual_equivalence": true,
+  "automatic": false,
+  "manual_review_required": true
+}

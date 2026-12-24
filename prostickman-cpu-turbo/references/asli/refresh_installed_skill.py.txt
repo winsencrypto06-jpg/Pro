@@ -1,0 +1,44 @@
+"""Refresh dibikingerak-pro after a rule change:   python tools/refresh_installed_skill.py
+
+This folder (~/.claude/skills/dibikingerak-pro) is the master AND the installed skill, so nothing is copied anywhere.
+(The V1.1 release version wrote ~/.claude/skills/cartoon-3d-short/SKILL.md, which is another skill on this PC: removed 2026-11-20.)
+It does:
+ 1. rules/DIBIKINGERAK_RULES.md = DIBIKINGERAK_RULES.md (copy for helpers and cloud sessions)
+ 2. rebuilds the rule slices rules/dept/<department>.md (tools/slice_rules.py, DIBIKINGERAK_RULES section 11 T1)
+ 3. replaces any <SKILL_ROOT> left in text files with this folder's path
+ 4. checks: SKILL.md name, section 11e present in every slice, the Blender tools and Blender itself exist
+Prints "Skill checked, up to date" when every check passes."""
+import os, re, sys, shutil, subprocess
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); R = ROOT.replace("\\", "/")
+ok = True
+def bad(msg):
+    global ok; ok = False; print("PROBLEM:", msg)
+
+shutil.copyfile(os.path.join(ROOT, "DIBIKINGERAK_RULES.md"), os.path.join(ROOT, "rules", "DIBIKINGERAK_RULES.md"))
+subprocess.run([sys.executable, os.path.join(ROOT, "tools", "slice_rules.py")], check=True, stdout=subprocess.DEVNULL)
+
+TEXT = (".md", ".txt", ".py", ".mjs", ".js", ".json", ".html")
+n = 0
+for dp, dn, fn in os.walk(ROOT):
+    dn[:] = [d for d in dn if d not in ("node_modules", ".git", "references")]
+    for f in fn:
+        if not f.lower().endswith(TEXT) or f == "refresh_installed_skill.py": continue
+        p = os.path.join(dp, f)
+        try: s = open(p, encoding="utf-8").read()
+        except Exception: continue
+        if "<SKILL_ROOT>" in s: open(p, "w", encoding="utf-8", newline="").write(s.replace("<SKILL_ROOT>", R)); n += 1
+if n: print("filled <SKILL_ROOT> in %d files" % n)
+
+head = open(os.path.join(ROOT, "SKILL.md"), encoding="utf-8").read(600)
+if not re.search(r"(?m)^name: dibikingerak-pro$", head): bad("SKILL.md name is not dibikingerak-pro")
+dept = os.path.join(ROOT, "rules", "dept")
+for f in sorted(os.listdir(dept)):
+    if f.endswith(".md") and f != "INDEX.md" and "11e. BUILD IN THREE.JS, RENDER IN BLENDER" not in open(os.path.join(dept, f), encoding="utf-8").read(): bad("slice %s lacks section 11e" % f)
+for f in ("tools/blender_render.py", "tools/blender_comp.py", "BLENDER_RENDER.md", "HANDOFF.md", "templates/blender_look/lock2.py"):
+    if not os.path.exists(os.path.join(ROOT, f)): bad("missing " + f)
+import glob
+BL = (sorted(glob.glob(r"C:\Program Files\Blender Foundation\Blender*\blender.exe")) or [shutil.which("blender") or "blender"])[-1]
+if not os.path.exists(BL): bad("Blender not found at " + BL + " (update SKILL.md and BLENDER_RENDER.md if it moved)")
+for exe in ("node", "ffmpeg"):
+    if not shutil.which(exe): bad(exe + " not on PATH")
+print("Skill checked, up to date" if ok else "Skill check found problems (above)")

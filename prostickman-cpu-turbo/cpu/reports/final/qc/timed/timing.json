@@ -1,0 +1,17 @@
+{
+  "video": "06e47d2084b16d202c987913cba11dc94e1bbd4f637ae588ea08bc506166404f",
+  "fit": "188d374ace0be022d29c30766d8a431c1bb3f6568daa923512116c30d0f6bd63",
+  "metadata": {
+    "codec_name": "h264",
+    "width": 540,
+    "height": 960,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "60/1",
+    "time_base": "1/15360",
+    "duration_ts": 122880
+  },
+  "frames": 480,
+  "intervals": 479,
+  "duration": 8.0,
+  "pts_verified": 480
+}

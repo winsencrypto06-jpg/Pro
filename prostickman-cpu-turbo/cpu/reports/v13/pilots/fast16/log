@@ -1,0 +1,18 @@
+Run: /workspace/Lab/v13/work-fast16/runs/687025c63265c9423abf4e8c8a05eccffc11531a1cb34d68d2b4fceee851a91a
+1/16 frame 0 • 0.059 fps • ETA 256.1s
+2/16 frame 1 • 0.104 fps • ETA 134.6s
+3/16 frame 2 • 0.139 fps • ETA 93.8s
+4/16 frame 3 • 0.169 fps • ETA 71.0s
+5/16 frame 4 • 0.193 fps • ETA 56.9s
+6/16 frame 5 • 0.217 fps • ETA 46.2s
+7/16 frame 6 • 0.236 fps • ETA 38.1s
+8/16 frame 7 • 0.256 fps • ETA 31.3s
+9/16 frame 8 • 0.270 fps • ETA 25.9s
+10/16 frame 9 • 0.284 fps • ETA 21.1s
+11/16 frame 10 • 0.295 fps • ETA 16.9s
+12/16 frame 11 • 0.307 fps • ETA 13.0s
+13/16 frame 12 • 0.316 fps • ETA 9.5s
+14/16 frame 13 • 0.326 fps • ETA 6.1s
+15/16 frame 14 • 0.335 fps • ETA 3.0s
+16/16 frame 15 • 0.344 fps • ETA 0.0s
+{"total": 54.41929637299995, "setup_and_render": 53.069959057999995, "encode_verify": 1.349337314999957, "workers": 1, "cache_hits": 0, "frames": 16, "sha256": "6073e987429b1c3c4bec38ec39fb188b85992b77124eaf0546a1b5cad8865d80"}

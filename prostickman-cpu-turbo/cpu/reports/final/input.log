@@ -1,0 +1,10 @@
+add-on sha256 28beb3bf5e5d3046a7d0095a7029af24bbfc41cc8828de725953e8bb4298f44e entries 915
+internal checksums 914
+adapter b39bb99bfc191fa61d319f862ef2ebfff19c1e66abc16e2d74360169c08b0071 source 0cee52e9f3ba590280b688ce95cfd865fd1b4022e00151437b04b91fe93ff24e
+hd60 matched adapter, source and demo [1080, 1920]
+hd matched adapter, source and demo [1080, 1920]
+sixty matched adapter, source and demo [540, 960]
+repeat matched adapter, source and demo [1080, 1920]
+eight matched adapter, source and demo [540, 960]
+v13 driver sha256 66321b99621288b068dd7f90fa8fe176f467a8ef20a99f3e01439e58255bd7d3
+original sha256 dc0b188727049c570d3fdf255f2f12f48894d34aa130dc7713266c64abab70d9 matched files 1207 in skill 1206 character paths 656

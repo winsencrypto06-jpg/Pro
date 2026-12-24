@@ -1,0 +1,4 @@
+picture seam: last vs first frame mean difference 56.4  FAIL (<= 12)
+sound: no audio stream (silent video)
+watch the seam: /workspace/Lab/integration/runs/a566fd0c1c3d5ca143ecf5d055fc1a0950ffb7d243e2d9d894b088f003018f02/video_loop3.mp4
+LOOP FAIL

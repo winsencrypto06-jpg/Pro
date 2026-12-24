@@ -1,0 +1,1 @@
+{"bitstream": true, "captions": {"frames": 56, "mismatch": [], "painted": 56, "passed": true}, "cpu": 84.88, "drawn": [46, 47, 48, 49, 50, 51, 52, 53, 54, 55], "elapsed": 45.768008394996286, "exact": 56, "input": "783b8459fdaa6f407482204fd0d4c7858fbceb4544e41ddd6b74200c3fc809cd", "peak": 884097024, "replayed": 0, "steal_whole_VM": 68.14999999999418, "verified": true}

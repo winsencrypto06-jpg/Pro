@@ -1,0 +1,91 @@
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+Python 3.12.3
+v24.22.3
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+{"os": "Ubuntu 24.04.5 LTS", "arch": "x86_64", "logical_cpus": 5, "physical_cores_visible": 5, "affinity": 5, "cpu_max": "400000 100000", "cpu_quota": 4.0, "effective_cpu_upper_bound": 4.0, "ram_bytes": 35743723520, "memory_max": "34359738368", "usable_ram_upper_bound_bytes": 34359738368, "available_host_ram_bytes": 34661326848, "cgroup_memory_current_bytes": "5450346496", "disk_free_bytes": 40619974656, "gpu_device_nodes": []}
+test_camera_guard (test_candidate.CandidateTests.test_camera_guard) ... ok
+test_cannot_install_unverified (test_candidate.CandidateTests.test_cannot_install_unverified) ... ok
+test_disjoint (test_candidate.CandidateTests.test_disjoint) ... ok
+test_kit_guard (test_candidate.CandidateTests.test_kit_guard) ... ok
+test_sample_code_digest (test_candidate.CandidateTests.test_sample_code_digest) ... ok
+test_bounded_trials (test_cold.ColdTests.test_bounded_trials) ... ok
+test_cold_sequence (test_cold.ColdTests.test_cold_sequence) ... ok
+test_driver_guard (test_cold.ColdTests.test_driver_guard) ... ok
+test_fresh_destination (test_cold.ColdTests.test_fresh_destination) ... ok
+test_no_replay_or_hits (test_cold.ColdTests.test_no_replay_or_hits) ... ok
+test_meter_is_optional (test_cold.HostTests.test_meter_is_optional) ... ok
+test_separate_host_counters (test_cold.HostTests.test_separate_host_counters) ... ok
+test_damaged_png_cannot_publish_partial_run (test_prefix.PrefixTests.test_damaged_png_cannot_publish_partial_run) ... ok
+test_extend_leaves_only_tail_pending_and_never_replaces (test_prefix.PrefixTests.test_extend_leaves_only_tail_pending_and_never_replaces) ... ok
+test_missing_index_or_bad_caption (test_prefix.PrefixTests.test_missing_index_or_bad_caption) ... ok
+test_no_production_or_wrong_key (test_prefix.PrefixTests.test_no_production_or_wrong_key) ... ok
+test_shorten_does_not_share_writable_files_or_transfer_approval (test_prefix.PrefixTests.test_shorten_does_not_share_writable_files_or_transfer_approval) ... ok
+test_symlinks_rejected (test_prefix.PrefixTests.test_symlinks_rejected) ... ok
+test_conflicts (test_preflight.ArchiveTests.test_conflicts) ... ok
+test_count (test_preflight.ArchiveTests.test_count) ... ok
+test_crc (test_preflight.ArchiveTests.test_crc) ... ok
+test_inventory (test_preflight.ArchiveTests.test_inventory) ... ok
+test_link (test_preflight.ArchiveTests.test_link) ... ok
+test_mismatch_before_parsing (test_preflight.ArchiveTests.test_mismatch_before_parsing) ... ok
+test_no_overwrite (test_preflight.ArchiveTests.test_no_overwrite) ... ok
+test_unsafe_names (test_preflight.ArchiveTests.test_unsafe_names) ... ok
+test_quota (test_preflight.QuotaTests.test_quota) ... ok
+test_both_guards_and_captions_required (test_preview12.ClipTests.test_both_guards_and_captions_required) ... ok
+test_camera_timebase (test_preview12.ClipTests.test_camera_timebase) ... ok
+test_corrupt_input_aborts_before_publication (test_preview12.ClipTests.test_corrupt_input_aborts_before_publication) ... ok
+test_no_full_timeline (test_preview12.ClipTests.test_no_full_timeline) ... ok
+test_offset_cannot_approve_full_preview (test_preview12.ClipTests.test_offset_cannot_approve_full_preview) ... ok
+test_prefix_has_no_gate_or_video (test_preview12.ClipTests.test_prefix_has_no_gate_or_video) ... ok
+test_revise_refuses_oversized_and_partial_sources (test_preview12.ClipTests.test_revise_refuses_oversized_and_partial_sources) ... ok
+test_duplicate_pair (test_proof.EvidenceTests.test_duplicate_pair) ... ok
+test_frames (test_proof.EvidenceTests.test_frames) ... ok
+test_temporal_results (test_proof.EvidenceTests.test_temporal_results) ... ok
+test_asset_revision (test_quality.AdditionalTests.test_asset_revision) ... ok
+test_audio_only (test_quality.AdditionalTests.test_audio_only) ... ok
+test_audio_overrun (test_quality.AdditionalTests.test_audio_overrun) ... ok
+test_bake_missing_map (test_quality.AdditionalTests.test_bake_missing_map) ... ok
+test_captions (test_quality.AdditionalTests.test_captions) ... ok
+test_duplicate_id_rejected (test_quality.AdditionalTests.test_duplicate_id_rejected) ... ok
+test_report_process_is_not_a_pass (test_quality.AdditionalTests.test_report_process_is_not_a_pass) ... ok
+test_safe_portability (test_quality.AdditionalTests.test_safe_portability) ... ok
+test_camera_cannot_target_source_or_existing_folder (test_repair.RecoveryTest.test_camera_cannot_target_source_or_existing_folder) ... ok
+test_isolated_restore_cannot_be_published_if_mismatch (test_repair.RecoveryTest.test_isolated_restore_cannot_be_published_if_mismatch) ... ok
+test_match_enforced (test_repair.RecoveryTest.test_match_enforced) ... ok
+test_no_full_recovery (test_repair.RecoveryTest.test_no_full_recovery) ... ok
+test_no_overwrite (test_repair.RecoveryTest.test_no_overwrite) ... ok
+test_reject_missing_records (test_repair.RecoveryTest.test_reject_missing_records) ... ok
+test_atomic_failure_keeps_old_manifest (test_turbo.TurboTests.test_atomic_failure_keeps_old_manifest) ... ok
+test_cache_invalidation (test_turbo.TurboTests.test_cache_invalidation) ... ok
+test_integrity (test_turbo.TurboTests.test_integrity) ... ok
+test_local_revision (test_turbo.TurboTests.test_local_revision) ... ok
+test_lock_released_on_exception (test_turbo.TurboTests.test_lock_released_on_exception) ... ok
+test_memory_budget (test_turbo.TurboTests.test_memory_budget) ... ok
+test_pixels_and_timing (test_turbo.TurboTests.test_pixels_and_timing) ... ok
+test_production_locked (test_turbo.TurboTests.test_production_locked) ... ok
+test_scheduler (test_turbo.TurboTests.test_scheduler) ... ok
+test_timebase (test_turbo.TurboTests.test_timebase) ... ok
+
+----------------------------------------------------------------------
+Ran 61 tests in 0.823s
+
+OK
+/results/probe/A/baseline 31.464302128999407 0
+{"reference": "/results/probe/A/baseline", "visual": "5e6faadce7671b3b2c4ed53085b0ea1f0fe54a21cf7948f0fc4f13cd1684d9b2"}
+/results/probe/meter 49.67139307999969 0
+{'frames': 4, 'size': [540, 960], 'exact': 4, 'adjacent_duplicates': [], 'changed_pixels': 0, 'passed': True}
+{"quality_exit": 0, "original_s": 31.464302128999407, "turbo_s": 49.67139307999969, "raw_time_ratio": 0.6334491581164972}
+Run: /results/probe/B/runs/3b3e0e8c3bc231164ea4a2073888777af63d20993e13fdde66dd49b45a4560cc
+{"total": 3.5697486030003347, "workers": 0, "cache_hits": 4, "frames": 4, "sha256": "15711bf69af1fc2f8e4cc8a2b121b7202457954b31b30dc2ef803c415060ca63", "encode_verify": 0}
+{'provenance': True, 'bitstream': True, 'captions': True}

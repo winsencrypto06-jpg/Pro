@@ -1,0 +1,29 @@
+{
+  "diagnostic_only": true,
+  "video": "8f19272dcb348fee57c440691ad156f154e6e4773a4eeec8ebb24d4a52a3d937",
+  "metadata": {
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "60/1",
+    "time_base": "1/15360",
+    "duration_ts": 122880
+  },
+  "duration": 8,
+  "reference_rate_hz": 30,
+  "decoded_fps": 60,
+  "native_reported_seconds": 16.0,
+  "native_still_percent": 31.315240083507305,
+  "native_rest_percent": 48.01670146137787,
+  "measured": {
+    "fitted": 479,
+    "intervals_used": 479,
+    "low_confidence": 0,
+    "cuts": 0,
+    "still_percent": 16.49269311064718,
+    "rest_percent": 38.413361169102295,
+    "median_px_per_1_30_s": 4.791684653051704,
+    "p90_px_per_1_30_s": 26.845771283752153
+  }
+}

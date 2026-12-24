@@ -1,0 +1,4 @@
+Run: /workspace/Lab/extra/runs/54df828958be9641622594c7efc207e960c8d4d90a24f29e17e6f7a26fd86d26
+1/2 frame 0 • 0.055 fps • ETA 18.1s
+2/2 frame 1 • 0.080 fps • ETA 0.0s
+{"total": 29.309743260999312, "setup_and_render": 28.554637747000015, "encode_verify": 0.7551055139992968, "workers": 1, "cache_hits": 0, "frames": 2, "sha256": "7f489b4d36a9c166db495eaff27f024aaaf817844fcf26d3aa3143c0cc2d1fee"}

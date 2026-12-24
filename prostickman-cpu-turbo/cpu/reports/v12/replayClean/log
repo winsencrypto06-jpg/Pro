@@ -1,0 +1,13 @@
+Run: /workspace/Lab/v12/work-replayClean/runs/f8c4252c7ca17fba508fa529e5e5aeb3fb47dd03e6e8389186a2a6a4e524fb39
+Reused 46 verified frames before the first visual change
+47/56 frame 46 • 0.013 fps • ETA 709.0s
+48/56 frame 47 • 0.025 fps • ETA 321.2s
+49/56 frame 48 • 0.037 fps • ETA 191.6s
+50/56 frame 49 • 0.048 fps • ETA 125.4s
+51/56 frame 50 • 0.059 fps • ETA 85.3s
+52/56 frame 51 • 0.069 fps • ETA 58.0s
+53/56 frame 52 • 0.079 fps • ETA 38.0s
+54/56 frame 53 • 0.088 fps • ETA 22.6s
+55/56 frame 54 • 0.098 fps • ETA 10.2s
+56/56 frame 55 • 0.107 fps • ETA 0.0s
+{"total": 99.98738705000142, "setup_and_render": 97.54253187400172, "encode_verify": 2.4448551759996917, "workers": 1, "cache_hits": 46, "frames": 56, "sha256": "2fdb84fc33e120e22206ccb3b2e9964a0fc43e2c85167d01c3fe48984c662a87"}

@@ -1,0 +1,95 @@
+{
+  "last": {
+    "count": 12,
+    "seconds": 34.59661435599992,
+    "cpu_seconds": 75.58,
+    "mean_draw_capture_after_first_ms": 1590.395038636363,
+    "png_exact": 12,
+    "captions": {
+      "frames": 12,
+      "mismatch": [],
+      "painted": 12,
+      "passed": true
+    },
+    "video": "0dfe1a1fe077fa52e38fe53bd884703b3a9e3a808d6cd29a3259a5fc77472b40"
+  },
+  "a": {
+    "count": 12,
+    "seconds": 40.00388003399712,
+    "cpu_seconds": 85.97,
+    "mean_draw_capture_after_first_ms": 1903.7003267272726,
+    "png_exact": 12,
+    "captions": {
+      "frames": 12,
+      "mismatch": [],
+      "painted": 12,
+      "passed": true
+    },
+    "video": "0dfe1a1fe077fa52e38fe53bd884703b3a9e3a808d6cd29a3259a5fc77472b40"
+  },
+  "b": {
+    "count": 12,
+    "seconds": 39.13512596199871,
+    "cpu_seconds": 87.47,
+    "mean_draw_capture_after_first_ms": 1810.9231157272732,
+    "png_exact": 12,
+    "captions": {
+      "frames": 12,
+      "mismatch": [],
+      "painted": 12,
+      "passed": true
+    },
+    "video": "0dfe1a1fe077fa52e38fe53bd884703b3a9e3a808d6cd29a3259a5fc77472b40"
+  },
+  "c": {
+    "count": 16,
+    "seconds": 45.900926267000614,
+    "cpu_seconds": 103.77,
+    "mean_draw_capture_after_first_ms": 1740.3096162666666,
+    "png_exact": 16,
+    "captions": {
+      "frames": 16,
+      "mismatch": [],
+      "painted": 16,
+      "passed": true
+    },
+    "video": "6073e987429b1c3c4bec38ec39fb188b85992b77124eaf0546a1b5cad8865d80"
+  },
+  "d": {
+    "count": 12,
+    "seconds": 40.80954105700221,
+    "cpu_seconds": 80.13000000000001,
+    "mean_draw_capture_after_first_ms": 1651.7855170909095,
+    "png_exact": 12,
+    "captions": {
+      "frames": 12,
+      "mismatch": [],
+      "painted": 12,
+      "passed": true
+    },
+    "video": "0dfe1a1fe077fa52e38fe53bd884703b3a9e3a808d6cd29a3259a5fc77472b40"
+  },
+  "phase": {
+    "count": 6,
+    "seconds": 32.49577872100053,
+    "cpu_seconds": 56.14,
+    "mean_draw_capture_after_first_ms": 1904.5230609999985,
+    "png_exact": 6,
+    "captions": {
+      "frames": 6,
+      "mismatch": [],
+      "painted": 6,
+      "passed": true
+    },
+    "video": "732c0b4d474cf2a1db36f923ebe9978bfd3157f95dda2ebc1e1f6b0ed46d3535",
+    "median_ms_after_first": {
+      "start": 3,
+      "color": 284.79999999701977,
+      "maskDepth": 72.70000000298023,
+      "maskCards": 31.400000005960464,
+      "bright": 8.899999998509884,
+      "blur": 107.20000000298023,
+      "composite": 1015.6999999955297
+    }
+  }
+}

@@ -1,0 +1,4 @@
+Run: /workspace/Lab/v11/scene/runs/875f2f2f1eec9b4613b0aeb49c798b8a7a82ee8295b23a75d850f0c74c29173c
+1/2 frame 0 • 0.041 fps • ETA 24.1s
+2/2 frame 1 • 0.076 fps • ETA 0.0s
+{"total": 30.776030746001197, "setup_and_render": 30.345662264000566, "encode_verify": 0.43036848200063105, "workers": 1, "cache_hits": 0, "frames": 2, "sha256": "4e00b85157888e30c28b05c32ba09daa00504533fdb82c02fc05192df6e84435"}

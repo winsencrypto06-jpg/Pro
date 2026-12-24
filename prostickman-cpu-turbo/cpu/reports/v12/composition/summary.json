@@ -1,0 +1,32 @@
+{
+  "files": {
+    "f_00000.png": {
+      "stock": "b3969590d184e3ae3269a8e8cfbc6c4b9ae84e22c73c3420041c9a6fa1ecb23c",
+      "turbo": "b3969590d184e3ae3269a8e8cfbc6c4b9ae84e22c73c3420041c9a6fa1ecb23c",
+      "changed_pixels": 0
+    },
+    "f_00151.png": {
+      "stock": "64d788c8f0196949e2bc19b3b7eba0e994b075c9d2147c43270bcea99c30f6c8",
+      "turbo": "64d788c8f0196949e2bc19b3b7eba0e994b075c9d2147c43270bcea99c30f6c8",
+      "changed_pixels": 0
+    },
+    "f_00157.png": {
+      "stock": "dfb48b208d96a8c3eb8868acdf0e231c2e3bbadda1c4c39d04e9fec2433dcc1d",
+      "turbo": "dfb48b208d96a8c3eb8868acdf0e231c2e3bbadda1c4c39d04e9fec2433dcc1d",
+      "changed_pixels": 0
+    },
+    "f_00162.png": {
+      "stock": "8415cae4cdb1a54257ebb963831a105e526cb74dbbbe4b037d0d2a3276dba4bc",
+      "turbo": "8415cae4cdb1a54257ebb963831a105e526cb74dbbbe4b037d0d2a3276dba4bc",
+      "changed_pixels": 0
+    },
+    "f_459.5.png": {
+      "stock": "dc9808e84a71656517e4a203eb993821260aaad00b1711723ee15f44b1390c47",
+      "turbo": "dc9808e84a71656517e4a203eb993821260aaad00b1711723ee15f44b1390c47",
+      "changed_pixels": 0
+    }
+  },
+  "raw_endpoint_mae": 0.7649048566818237,
+  "encoded_seam_evaluated": false,
+  "production": false
+}

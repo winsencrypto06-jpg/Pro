@@ -1,0 +1,6 @@
+{"kind": "launch", "ms": 581.5207829999999, "worker": "worker-1798055246095661734-0.log"}
+{"kind": "browser", "ms": 1114.783465, "worker": "worker-1798055246095661734-0.log"}
+{"kind": "scene", "ms": 1381.271609, "worker": "worker-1798055246095661734-0.log"}
+{"kind": "ready", "ms": 2481.86113, "glInfo": {"vendor": "Google Inc. (Google)", "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)", "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)", "maxTex": 8192, "maxSamples": 4, "aa": true}, "info": {"frames": 460, "fps": 30, "W": 540, "H": 960, "cast": ["master", "kid", "lady"], "places": ["platform"]}, "browser": "131.0.6778.33", "cache": "/workspace/Lab/extra/runs/99c73aa024193363020f19937808baa48fb5f6aed2453e866617800c243519a0/tmpzq2ecmo5/0/puppets", "worker": "worker-1798055246095661734-0.log"}
+{"kind": "frame", "ms": 9430.760714999999, "g": 0, "f": 0, "draw": 1472.689895, "capture": 5474.302061, "write": 1.7841329999992013, "worker": "worker-1798055246095661734-0.log"}
+{"kind": "frame", "ms": 12846.737062, "g": 1, "f": 0.5, "draw": 98.36025700000027, "capture": 3316.2427769999995, "write": 1.261188000000402, "worker": "worker-1798055246095661734-0.log"}

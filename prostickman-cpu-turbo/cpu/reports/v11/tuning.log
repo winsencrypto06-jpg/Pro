@@ -1,0 +1,16 @@
+Run: /workspace/Lab/v11/tuning/runs/00f27072eeffee8b2b2bc996c1b70e9dd6bb5cea018377efb87dd963de93ddbc
+1/6 frame 0 • 0.074 fps • ETA 67.3s
+2/6 frame 1 • 0.131 fps • ETA 30.6s
+3/6 frame 2 • 0.175 fps • ETA 17.1s
+4/6 frame 3 • 0.214 fps • ETA 9.3s
+5/6 frame 4 • 0.246 fps • ETA 4.1s
+6/6 frame 5 • 0.275 fps • ETA 0.0s
+{"total": 23.004046204001497, "setup_and_render": 22.328723287002504, "encode_verify": 0.6753229169989936, "workers": 1, "cache_hits": 0, "frames": 6, "sha256": "732c0b4d474cf2a1db36f923ebe9978bfd3157f95dda2ebc1e1f6b0ed46d3535"}
+1/6 frame 0 • 0.052 fps • ETA 96.0s
+2/6 frame 1 • 0.094 fps • ETA 42.5s
+3/6 frame 2 • 0.130 fps • ETA 23.1s
+4/6 frame 3 • 0.154 fps • ETA 13.0s
+5/6 frame 4 • 0.178 fps • ETA 5.6s
+6/6 frame 5 • 0.202 fps • ETA 0.0s
+{"total": 30.5484069669983, "setup_and_render": 29.98284113900081, "encode_verify": 0.5655658279974887, "workers": 2, "cache_hits": 0, "frames": 6, "sha256": "732c0b4d474cf2a1db36f923ebe9978bfd3157f95dda2ebc1e1f6b0ed46d3535"}
+{'frames': 6, 'seconds': {'1': 23.004046204001497, '2': 30.5484069669983}, 'workers': 1}

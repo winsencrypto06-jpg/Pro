@@ -1,0 +1,10 @@
+render_gpu: film.js patch did not find its place: void main(){ vec3 c = texture2D(tC, vUv).rgb; float l = dot(
+[page] [GroupMarkerNotSet(crbug.com/242999)!:A0301C007C0D0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
+WebGL renderer: ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)  |  vendor: Google Inc. (Google)  |  WebGL 2.0 (OpenGL ES 3.0 Chromium)  |  browser 131.0.6778.33  |  mode software, grab screenshot
+film: 460 frames at 30 fps, 1080x1920, cast master, kid, lady
+still /workspace/Lab/v12/evidence/composition/stock/f_00000.png
+still /workspace/Lab/v12/evidence/composition/stock/f_00151.png
+still /workspace/Lab/v12/evidence/composition/stock/f_00157.png
+still /workspace/Lab/v12/evidence/composition/stock/f_00162.png
+still /workspace/Lab/v12/evidence/composition/stock/f_459.5.png
+stills: 5 frames in 53.5 s = 10697 ms/frame (draw 668 + grab 10029) -> /workspace/Lab/v12/evidence/composition/stock

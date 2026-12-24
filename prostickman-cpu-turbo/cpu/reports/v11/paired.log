@@ -1,0 +1,5 @@
+/workspace/Lab/v11/pair/A/baseline 130.87362175899761 0
+{"reference": "/workspace/Lab/v11/pair/A/baseline", "visual": "a6c0bc59a53ef2ad7e327d6686187a7d99537679ab6d84bc7c9005e887938687"}
+/workspace/Lab/v11/pair/meter 94.00121815799866 0
+{'frames': 12, 'size': [1080, 1920], 'exact': 12, 'adjacent_duplicates': [], 'changed_pixels': 0, 'passed': True}
+{"quality_exit": 0, "original_s": 130.87362175899761, "turbo_s": 94.00121815799866, "raw_time_ratio": 1.3922545295000672}

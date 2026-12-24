@@ -1,0 +1,6 @@
+Run: /results/probe/B/runs/306d95d836035a3db0d91c98d93f6e8b6d46eb8391b82bb6c6a0af9b4e1b7ded
+1/4 frame 0 • 0.030 fps • ETA 100.0s
+2/4 frame 1 • 0.055 fps • ETA 36.1s
+3/4 frame 2 • 0.078 fps • ETA 12.8s
+4/4 frame 3 • 0.097 fps • ETA 0.0s
+{"total": 48.706975295999996, "setup_and_render": 48.116006363, "encode_verify": 0.5909689329999992, "workers": 1, "cache_hits": 0, "frames": 4, "sha256": "15711bf69af1fc2f8e4cc8a2b121b7202457954b31b30dc2ef803c415060ca63"}

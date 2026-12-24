@@ -1,0 +1,6 @@
+Run: /workspace/Lab/v11/shm/runs/7323f6a37ad99b927f198b003cadbfdf5f2e4734d10f7a41dcfa7ab5cfdbd4a4
+1/4 frame 0 • 0.052 fps • ETA 57.6s
+2/4 frame 1 • 0.079 fps • ETA 25.4s
+3/4 frame 2 • 0.095 fps • ETA 10.6s
+4/4 frame 3 • 0.107 fps • ETA 0.0s
+{"total": 42.730857296002796, "setup_and_render": 41.89429486100198, "encode_verify": 0.8365624350008147, "workers": 1, "cache_hits": 0, "frames": 4, "sha256": "a5eebc03dc3040c6f94c0ce2d087b8c5db0e692a35f78ce03837b6b210762da5"}

@@ -1,0 +1,10 @@
+{
+  "seconds": 43.48941407199891,
+  "cpu_s": 82.89,
+  "mean_cores": 1.9059810707675078,
+  "peak_tree_rss": 879968256,
+  "read": 36864,
+  "written": 13824000,
+  "exit": 0,
+  "observed_s": {}
+}

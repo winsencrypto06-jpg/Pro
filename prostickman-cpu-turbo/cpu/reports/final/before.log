@@ -1,0 +1,9 @@
+Rick from QC file False 13 18 6 8
+Rick with only one successful check and one successful pattern {'passed': True, 'checks': 1, 'within': 1, 'outside': [], 'patterns': 1, 'held': 1, 'failed': []}
+Job for one corrupt last frame 480 evaluations, first capture 479
+compare equal True
+compare alpha False
+compare gap stopped on missing file
+compare extra True
+compare static_both False
+Simulated QC with zero subprocess exit codes, empty plan gates, partial Rick report, no VO. automatic True manual review required True voice present False
